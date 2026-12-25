@@ -1,0 +1,167 @@
+{
+  "total_files": 32,
+  "code_files": 12,
+  "results_files": 20,
+  "files": [
+    {
+      "path": "code/stage1a_download_all_data.py",
+      "bytes": 17905,
+      "sha256": "06722b5046c8d3315c1d1716ce28f65ac82c92bb6e2267a2dc1aa44aa2b51a10"
+    },
+    {
+      "path": "code/stage1b_build_predicate_dag.py",
+      "bytes": 46945,
+      "sha256": "a4ff14823671b6485bf6123addcd4f369cea3524e3c8d6f028d867cad0ce2337"
+    },
+    {
+      "path": "code/stage1b_download_510k_pdfs_and_dag.py",
+      "bytes": 22115,
+      "sha256": "95ce273568e9eb32e8c07d819124fb58d1a493aee69d226e27b3fbe7b706a3d8"
+    },
+    {
+      "path": "code/stage1c_pull_maude_signals.py",
+      "bytes": 23774,
+      "sha256": "7abf6cfe43b7a665e75aa9d1fab1cd14c2022e85531dcfa91b77820a711a1eff"
+    },
+    {
+      "path": "code/stage1c_repair_maude_monthly.py",
+      "bytes": 7585,
+      "sha256": "c5a624191db5d1efbb66b868fb4a288b3ccc39d6d518e016a25d0d7538582933"
+    },
+    {
+      "path": "code/stage1d_health_canada_matching.py",
+      "bytes": 23906,
+      "sha256": "1fd2bd8e1331cdefea3d4cafe9322a1718abedba643bf76638958870f8fc84e9"
+    },
+    {
+      "path": "code/stage2_freeze_master_results.py",
+      "bytes": 32745,
+      "sha256": "c1a21a5bdd2fa8bd175ab35746e5e17ee111ff5bf22ff80247de6b80567c9b7a"
+    },
+    {
+      "path": "code/stage2_survival_models.R",
+      "bytes": 31266,
+      "sha256": "7d39ac34e00da722c80a2bf22d3bd8820313bc91fea1ff400d3e831853fe31fe"
+    },
+    {
+      "path": "code/stage2b_v32_sensitivity_and_audit.R",
+      "bytes": 15187,
+      "sha256": "f8eb998db091c8b39f8aa955c2ebcd4014ad13da66ac3dba3f338f34fb15bfe3"
+    },
+    {
+      "path": "code/stage2b_v32_sensitivity_and_audit.py",
+      "bytes": 26010,
+      "sha256": "b6a0bce68747109e434d6d8db21ae65f6180e48d2d553fd758a1ccd634ef2a4f"
+    },
+    {
+      "path": "code/stage3_generate_figures.py",
+      "bytes": 19279,
+      "sha256": "d627c492482b4f6159b712a362a68d890dc9e2bf19ad29550bb853e5a8bdc028"
+    },
+    {
+      "path": "code/stat_format.py",
+      "bytes": 878,
+      "sha256": "ccea2204d1d8fc8138c4e2a25c550752ea8c2eb82dc84cb3c2d4d30bafc0a6d6"
+    },
+    {
+      "path": "results/arthroplasty_devices_analytic.csv",
+      "bytes": 988612,
+      "sha256": "e397112f6eb830a19e7f0eb75d1f15679af700a8851ce4dd6f9f0bcb748900af"
+    },
+    {
+      "path": "results/arthroplasty_devices_v32_posted.csv",
+      "bytes": 1195095,
+      "sha256": "a84ee5cef43bd72bebc8219c9daf5a9e4b7f2854045c26596b6ec60824c54598"
+    },
+    {
+      "path": "results/arthroplasty_predicate_edges.csv",
+      "bytes": 178483,
+      "sha256": "8d24ca113d54755c44dcdb5fff782b8fbd70f3d1480a590daa3231101c1b5fdb"
+    },
+    {
+      "path": "results/curve_cif_competing_risks.csv",
+      "bytes": 107631,
+      "sha256": "806225950e5b337dcfdc6e11d9f3f66469e65b13600b4c5c6ac40cfd5daad7f8"
+    },
+    {
+      "path": "results/curve_km_delayed_entry.csv",
+      "bytes": 274990,
+      "sha256": "deee3206d01885e1cf7f0229f0c41c71e2fc72ae6dc2ad108388f3af78152649"
+    },
+    {
+      "path": "results/curve_km_hip_ge2003.csv",
+      "bytes": 73115,
+      "sha256": "ff096b11d5c45640f0c2cbaef463988949c5f97f820846a50ecf44fa504d4e94"
+    },
+    {
+      "path": "results/curve_km_knee_ge2003.csv",
+      "bytes": 56951,
+      "sha256": "7866bf1151aadb0ac0766d305216d993b5de908683bf48741fb02e688387fcf0"
+    },
+    {
+      "path": "results/curve_km_naive_alltime.csv",
+      "bytes": 283731,
+      "sha256": "e0b3ed21e17b0b6fc7a6f6be51be44cd052667ef54d33c1cfd3d81157d2523ea"
+    },
+    {
+      "path": "results/curve_km_primary_ge2003.csv",
+      "bytes": 160596,
+      "sha256": "10fba7cc45a8fc408242f8d093ee449bfc16b5d94ed06b518dfdbecd78fa0b27"
+    },
+    {
+      "path": "results/curve_sm_direct_clean.csv",
+      "bytes": 89659,
+      "sha256": "e779d54d606a432cd2be973c505777e09cb95dbd7df055d874252eab20dd88e0"
+    },
+    {
+      "path": "results/curve_sm_direct_tainted.csv",
+      "bytes": 88167,
+      "sha256": "09c6321ac5fecac79143364a667d2c170d2f854d160a28067e0c13c442c714e5"
+    },
+    {
+      "path": "results/master_results.json",
+      "bytes": 107352,
+      "sha256": "73d7b80ad876090513ec47dba149edf2c57b7b84eb86ed564743e0148e033c06"
+    },
+    {
+      "path": "results/maude_aligned_prerecall_counts.json",
+      "bytes": 1907,
+      "sha256": "4234d0c470a8b9c427a67e17fcd61d313ab2cd5e6310e42bde72869ccc921188"
+    },
+    {
+      "path": "results/maude_cascade_monthly_repaired.json",
+      "bytes": 34296,
+      "sha256": "12565c72099ef87d4434f24695db3c2b457443b70d40c794516e001c6724ac87"
+    },
+    {
+      "path": "results/stage1b_dag_summary.json",
+      "bytes": 6704,
+      "sha256": "b63cfa71a634c37256d1267c6354d9e78c85bb6fb571c8edba0d1705426e64c2"
+    },
+    {
+      "path": "results/stage1d_health_canada_summary.json",
+      "bytes": 10756,
+      "sha256": "bbc0ce6d58527573d1825098fb7443b3ec16a340a41867f1a8d8e84c63e86b73"
+    },
+    {
+      "path": "results/stage2_r_survival_results.json",
+      "bytes": 46048,
+      "sha256": "d4bca31c9bb56228f73578193a2b64af9dcd21663c42650f1ba05f4e9a70d5d5"
+    },
+    {
+      "path": "results/stage2b_v32_sensitivity.json",
+      "bytes": 7115,
+      "sha256": "aec3c0087c1adfa14164e9d03fa1356b8aee1e167f8c65e6f09acc3449011c49"
+    },
+    {
+      "path": "results/stage2b_v32_sensitivity_r.json",
+      "bytes": 5070,
+      "sha256": "41145e19ea3df9a7101eeea997531fcdbccab82927ab112b85852181dddfe6bf"
+    },
+    {
+      "path": "results/us_canada_matched_recalls.csv",
+      "bytes": 13224,
+      "sha256": "5276c4e97b958bbf54e04bd7f540500ff3226863ed4b1de406a942cb01a9a020"
+    }
+  ]
+}

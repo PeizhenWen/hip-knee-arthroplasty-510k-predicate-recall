@@ -1,0 +1,260 @@
+{
+  "n_linked": 1446,
+  "n_baseline_exposed_init_date": 562,
+  "n_baseline_exposed_posted_strict": 462,
+  "n_baseline_exposed_posted_strict_lt": 461,
+  "n_baseline_exposed_pre2007fb": 464,
+  "baseline_dir_posted_strict": {
+    "n": 1446,
+    "nevent": 326,
+    "hr": 1.199,
+    "ci_low": 0.843,
+    "ci_high": 1.705,
+    "p": 0.3125
+  },
+  "baseline_dir_posted_strict_lt": {
+    "n": 1446,
+    "nevent": 326,
+    "hr": 1.204,
+    "ci_low": 0.849,
+    "ci_high": 1.706,
+    "p": 0.2982
+  },
+  "ag_dir_posted_strict": {
+    "n": 1732,
+    "nevent": 326,
+    "hr": 1.168,
+    "ci_low": 0.872,
+    "ci_high": 1.564,
+    "p": 0.2969
+  },
+  "baseline_dir_pre2007fb": {
+    "n": 1446,
+    "nevent": 326,
+    "hr": 1.183,
+    "ci_low": 0.834,
+    "ci_high": 1.679,
+    "p": 0.3467
+  },
+  "ag_dir_pre2007fb": {
+    "n": 1732,
+    "nevent": 326,
+    "hr": 1.157,
+    "ci_low": 0.864,
+    "ci_high": 1.549,
+    "p": 0.3288
+  },
+  "unlinked_159_baseline_all_unexposed": {
+    "n": 1605,
+    "nevent": 364,
+    "hr": 1.084,
+    "ci_low": 0.826,
+    "ci_high": 1.423,
+    "p": 0.5596
+  },
+  "unlinked_159_baseline_all_exposed": {
+    "n": 1605,
+    "nevent": 364,
+    "hr": 1.03,
+    "ci_low": 0.803,
+    "ci_high": 1.323,
+    "p": 0.8142
+  },
+  "unlinked_159_ag_all_unexposed": {
+    "n": 1925,
+    "nevent": 364,
+    "hr": 1.301,
+    "ci_low": 1.038,
+    "ci_high": 1.63,
+    "p": 0.0222
+  },
+  "unlinked_159_ag_all_exposed": {
+    "n": 1925,
+    "nevent": 364,
+    "hr": 1.257,
+    "ci_low": 0.977,
+    "ci_high": 1.617,
+    "p": 0.0753
+  },
+  "cif_510k_only_1605": {
+    "n": 1605,
+    "n_clin_first": 239,
+    "n_admin_first": 125,
+    "overall_clin_5yr": {
+      "cif_pct": 8.75,
+      "se_pct": 0.74
+    },
+    "overall_clin_10yr": {
+      "cif_pct": 13.78,
+      "se_pct": 0.95
+    },
+    "overall_clin_15yr": {
+      "cif_pct": 19.27,
+      "se_pct": 1.21
+    },
+    "overall_admin_5yr": {
+      "cif_pct": 4.89,
+      "se_pct": 0.56
+    },
+    "overall_admin_10yr": {
+      "cif_pct": 7.97,
+      "se_pct": 0.74
+    },
+    "overall_admin_15yr": {
+      "cif_pct": 9.22,
+      "se_pct": 0.83
+    },
+    "hip_clin_10yr": {
+      "cif_pct": 12.27,
+      "se_pct": 1.19
+    },
+    "hip_clin_15yr": {
+      "cif_pct": 16.9,
+      "se_pct": 1.49
+    },
+    "knee_clin_10yr": {
+      "cif_pct": 15.84,
+      "se_pct": 1.56
+    },
+    "knee_clin_15yr": {
+      "cif_pct": 22.65,
+      "se_pct": 2.02
+    },
+    "gray_joint_clin_p": 0.0169
+  },
+  "cif_linked_1446": {
+    "n": 1446,
+    "n_clin_first": 214,
+    "n_admin_first": 112,
+    "overall_clin_5yr": {
+      "cif_pct": 8.51,
+      "se_pct": 0.77
+    },
+    "overall_clin_10yr": {
+      "cif_pct": 13.91,
+      "se_pct": 1.01
+    },
+    "overall_clin_15yr": {
+      "cif_pct": 19.82,
+      "se_pct": 1.32
+    },
+    "overall_admin_5yr": {
+      "cif_pct": 4.79,
+      "se_pct": 0.59
+    },
+    "overall_admin_10yr": {
+      "cif_pct": 7.76,
+      "se_pct": 0.78
+    },
+    "overall_admin_15yr": {
+      "cif_pct": 9.22,
+      "se_pct": 0.88
+    },
+    "hip_clin_10yr": {
+      "cif_pct": 12.35,
+      "se_pct": 1.26
+    },
+    "hip_clin_15yr": {
+      "cif_pct": 17.35,
+      "se_pct": 1.63
+    },
+    "knee_clin_10yr": {
+      "cif_pct": 15.99,
+      "se_pct": 1.66
+    },
+    "knee_clin_15yr": {
+      "cif_pct": 23.32,
+      "se_pct": 2.21
+    },
+    "gray_joint_clin_p": 0.0291
+  },
+  "within_knee_uncemented_vs_cemented": {
+    "contrast": "Uncemented / Porous Knee vs Cemented Standard Knee",
+    "hr": 1.303,
+    "ci_low": 0.937,
+    "ci_high": 1.811,
+    "p": 0.116
+  },
+  "child_name_only_baseline": {
+    "n": 1446,
+    "nevent": 326,
+    "hr": 1.017,
+    "ci_low": 0.741,
+    "ci_high": 1.397,
+    "p": 0.9157
+  },
+  "child_name_only_ag": {
+    "n": 1766,
+    "nevent": 326,
+    "hr": 1.247,
+    "ci_low": 0.918,
+    "ci_high": 1.694,
+    "p": 0.1575
+  },
+  "child_name_only_dual_mob": {
+    "n": 1623,
+    "nevent": 371,
+    "hr": 2.362,
+    "ci_low": 1.157,
+    "ci_high": 4.825,
+    "p": 0.0183
+  },
+  "child_name_only_constrained": {
+    "n": 1623,
+    "nevent": 371,
+    "hr": 1.996,
+    "ci_low": 1.185,
+    "ci_high": 3.365,
+    "p": 0.0094
+  },
+  "child_name_only_uncem_knee": {
+    "n": 1623,
+    "nevent": 371,
+    "hr": 1.639,
+    "ci_low": 1.072,
+    "ci_high": 2.506,
+    "p": 0.0225
+  },
+  "explicit_konly_n": 1421,
+  "explicit_konly_baseline": {
+    "n": 1421,
+    "nevent": 318,
+    "hr": 1.08,
+    "ci_low": 0.793,
+    "ci_high": 1.469,
+    "p": 0.6257
+  },
+  "explicit_konly_ag": {
+    "n": 1735,
+    "nevent": 318,
+    "hr": 1.298,
+    "ci_low": 0.958,
+    "ci_high": 1.758,
+    "p": 0.0921
+  },
+  "noninstr_recalled_n": 313,
+  "noninstr_baseline_exposed_n": 544,
+  "noninstr_baseline": {
+    "n": 1446,
+    "nevent": 313,
+    "hr": 1.1,
+    "ci_low": 0.775,
+    "ci_high": 1.56,
+    "p": 0.5945
+  },
+  "noninstr_ag": {
+    "n": 1775,
+    "nevent": 313,
+    "hr": 1.269,
+    "ci_low": 0.933,
+    "ci_high": 1.727,
+    "p": 0.1293
+  },
+  "cluster_aware_10yr_km_ci": {
+    "est_pct": 21.75,
+    "cluster_se_pct": 2.14,
+    "ci_low_pct": 17.56,
+    "ci_high_pct": 25.94,
+    "n_clusters": 162
+  }
+}

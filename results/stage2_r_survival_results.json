@@ -1,0 +1,2025 @@
+{
+  "left_truncation_audit": {
+    "window_510k_on_or_before_censor_n": 1651,
+    "nonimplant_excluded_n": 46,
+    "post_censor_clearance_excluded_n": 7,
+    "primary_ge2003_510k_n": 1605,
+    "primary_ge2003_510k_events": 364,
+    "primary_ge2003_km": {
+      "yr_3": {
+        "cum_inc_pct": 8,
+        "ci_low_pct": 6.62,
+        "ci_high_pct": 9.35,
+        "n_risk": 1319
+      },
+      "yr_5": {
+        "cum_inc_pct": 13.64,
+        "ci_low_pct": 11.86,
+        "ci_high_pct": 15.39,
+        "n_risk": 1143
+      },
+      "yr_10": {
+        "cum_inc_pct": 21.75,
+        "ci_low_pct": 19.48,
+        "ci_high_pct": 23.96,
+        "n_risk": 768
+      },
+      "yr_15": {
+        "cum_inc_pct": 28.49,
+        "ci_low_pct": 25.76,
+        "ci_high_pct": 31.12,
+        "n_risk": 417
+      }
+    },
+    "primary_hip_n": 911,
+    "primary_hip_events": 189,
+    "primary_hip_km": {
+      "yr_3": {
+        "cum_inc_pct": 6.21,
+        "ci_low_pct": 4.59,
+        "ci_high_pct": 7.8,
+        "n_risk": 775
+      },
+      "yr_5": {
+        "cum_inc_pct": 12.83,
+        "ci_low_pct": 10.52,
+        "ci_high_pct": 15.07,
+        "n_risk": 669
+      },
+      "yr_10": {
+        "cum_inc_pct": 20.08,
+        "ci_low_pct": 17.17,
+        "ci_high_pct": 22.89,
+        "n_risk": 461
+      },
+      "yr_15": {
+        "cum_inc_pct": 25.3,
+        "ci_low_pct": 21.89,
+        "ci_high_pct": 28.57,
+        "n_risk": 269
+      }
+    },
+    "primary_knee_n": 694,
+    "primary_knee_events": 175,
+    "primary_knee_km": {
+      "yr_3": {
+        "cum_inc_pct": 10.38,
+        "ci_low_pct": 8.01,
+        "ci_high_pct": 12.69,
+        "n_risk": 544
+      },
+      "yr_5": {
+        "cum_inc_pct": 14.67,
+        "ci_low_pct": 11.86,
+        "ci_high_pct": 17.4,
+        "n_risk": 474
+      },
+      "yr_10": {
+        "cum_inc_pct": 23.99,
+        "ci_low_pct": 20.33,
+        "ci_high_pct": 27.48,
+        "n_risk": 307
+      },
+      "yr_15": {
+        "cum_inc_pct": 33.01,
+        "ci_low_pct": 28.45,
+        "ci_high_pct": 37.28,
+        "n_risk": 148
+      }
+    },
+    "hip_vs_knee_logrank_p": 0.0041,
+    "naive_alltime_n": 3157,
+    "naive_alltime_events": 541,
+    "naive_alltime_km_immortal_biased": {
+      "yr_3": {
+        "cum_inc_pct": 4.23,
+        "ci_low_pct": 3.51,
+        "ci_high_pct": 4.93,
+        "n_risk": 2863
+      },
+      "yr_5": {
+        "cum_inc_pct": 7.01,
+        "ci_low_pct": 6.1,
+        "ci_high_pct": 7.92,
+        "n_risk": 2683
+      },
+      "yr_10": {
+        "cum_inc_pct": 11.69,
+        "ci_low_pct": 10.51,
+        "ci_high_pct": 12.86,
+        "n_risk": 2274
+      },
+      "yr_15": {
+        "cum_inc_pct": 15.86,
+        "ci_low_pct": 14.48,
+        "ci_high_pct": 17.22,
+        "n_risk": 1877
+      }
+    },
+    "delayed_entry_alltime_n": 3155,
+    "delayed_entry_alltime_events": 539,
+    "delayed_entry_alltime_km": {
+      "yr_3": {
+        "cum_inc_pct": 7.82,
+        "ci_low_pct": 6.52,
+        "ci_high_pct": 9.11,
+        "n_risk": 1583
+      },
+      "yr_5": {
+        "cum_inc_pct": 12.51,
+        "ci_low_pct": 10.92,
+        "ci_high_pct": 14.08,
+        "n_risk": 1558
+      },
+      "yr_10": {
+        "cum_inc_pct": 19.07,
+        "ci_low_pct": 17.22,
+        "ci_high_pct": 20.87,
+        "n_risk": 1729
+      },
+      "yr_15": {
+        "cum_inc_pct": 23.69,
+        "ci_low_pct": 21.74,
+        "ci_high_pct": 25.6,
+        "n_risk": 1652
+      }
+    },
+    "pma_ge2003_n": 18,
+    "pma_ge2003_events": 7,
+    "pma_ge2003_km": {
+      "yr_3": {
+        "cum_inc_pct": 11.11,
+        "ci_low_pct": 0,
+        "ci_high_pct": 24.51,
+        "n_risk": 16
+      },
+      "yr_5": {
+        "cum_inc_pct": 16.67,
+        "ci_low_pct": 0,
+        "ci_high_pct": 32.22,
+        "n_risk": 15
+      },
+      "yr_10": {
+        "cum_inc_pct": 38.89,
+        "ci_low_pct": 11.66,
+        "ci_high_pct": 57.73,
+        "n_risk": 11
+      }
+    },
+    "delayed_entry_pma_vs_510k_cox": {
+      "n": 3180,
+      "nevent": 547,
+      "concordance": 0.6134,
+      "concordance_se": 0.0134,
+      "terms": {
+        "is_pma": {
+          "hr": 1.56,
+          "ci_low": 0.773,
+          "ci_high": 3.151,
+          "p": 0.2149
+        },
+        "is_knee": {
+          "hr": 1.611,
+          "ci_low": 1.359,
+          "ci_high": 1.91,
+          "p": 4.061e-08
+        },
+        "is_large_oem": {
+          "hr": 1.688,
+          "ci_low": 1.407,
+          "ci_high": 2.025,
+          "p": 1.73e-08
+        },
+        "hr_arch": {
+          "hr": 1.312,
+          "ci_low": 1.076,
+          "ci_high": 1.6,
+          "p": 0.0072
+        }
+      }
+    }
+  },
+  "risk_set_audit": {
+    "window_510k_on_or_before_censor_n": 1651,
+    "nonimplant_excluded_n": 46,
+    "post_censor_clearance_excluded_n": 7,
+    "implant_primary_n": 1605,
+    "implant_linked_n": 1446,
+    "linkage_pct": 90.1,
+    "baseline_direct_exposed_n": 562,
+    "simon_makuch_interval_rows_exposed": 882,
+    "simon_makuch_devices_exposed_at_time0": 562,
+    "linked_recall_devices": 326,
+    "linked_distinct_recall_events": 248,
+    "n_applicant_clusters": 151,
+    "n_coarse_mfr_groups": 7,
+    "clinical_first_n": 214,
+    "admin_first_n": 112,
+    "ever_high_risk_after_admin_first_n": 29
+  },
+  "predicate_cascade_models": {
+    "ag_dir_unadjusted": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.5409,
+      "concordance_se": 0.0135,
+      "terms": {
+        "tainted": {
+          "hr": 1.445,
+          "ci_low": 1.149,
+          "ci_high": 1.817,
+          "p": 0.0016
+        }
+      }
+    },
+    "ag_dir_model_based": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.5952,
+      "concordance_se": 0.0163,
+      "terms": {
+        "tainted": {
+          "hr": 1.323,
+          "ci_low": 1.044,
+          "ci_high": 1.677,
+          "p": 0.0204
+        },
+        "is_knee": {
+          "hr": 1.227,
+          "ci_low": 0.981,
+          "ci_high": 1.536,
+          "p": 0.0733
+        },
+        "is_large_oem": {
+          "hr": 1.419,
+          "ci_low": 1.116,
+          "ci_high": 1.804,
+          "p": 0.0043
+        },
+        "hr_arch": {
+          "hr": 1.447,
+          "ci_low": 1.146,
+          "ci_high": 1.826,
+          "p": 0.0019
+        }
+      }
+    },
+    "ag_dir_applicant_cluster_no_lineage": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.5952,
+      "concordance_se": 0.0204,
+      "terms": {
+        "tainted": {
+          "hr": 1.323,
+          "ci_low": 1.013,
+          "ci_high": 1.729,
+          "p": 0.0398
+        },
+        "is_knee": {
+          "hr": 1.227,
+          "ci_low": 1.004,
+          "ci_high": 1.501,
+          "p": 0.0456
+        },
+        "is_large_oem": {
+          "hr": 1.419,
+          "ci_low": 0.939,
+          "ci_high": 2.145,
+          "p": 0.0966
+        },
+        "hr_arch": {
+          "hr": 1.447,
+          "ci_low": 1.074,
+          "ci_high": 1.948,
+          "p": 0.0151
+        }
+      }
+    },
+    "ag_dir_primary": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.5997,
+      "concordance_se": 0.0206,
+      "terms": {
+        "tainted": {
+          "hr": 1.249,
+          "ci_low": 0.92,
+          "ci_high": 1.696,
+          "p": 0.1534
+        },
+        "is_knee": {
+          "hr": 1.24,
+          "ci_low": 1.011,
+          "ci_high": 1.521,
+          "p": 0.0391
+        },
+        "is_large_oem": {
+          "hr": 1.445,
+          "ci_low": 0.934,
+          "ci_high": 2.236,
+          "p": 0.0986
+        },
+        "hr_arch": {
+          "hr": 1.437,
+          "ci_low": 1.061,
+          "ci_high": 1.946,
+          "p": 0.0192
+        },
+        "log_n_pred": {
+          "hr": 1.13,
+          "ci_low": 0.914,
+          "ci_high": 1.397,
+          "p": 0.2597
+        }
+      }
+    },
+    "ag_dir_shared_recall_event_cluster": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.5997,
+      "concordance_se": 0.0203,
+      "terms": {
+        "tainted": {
+          "hr": 1.249,
+          "ci_low": 0.963,
+          "ci_high": 1.621,
+          "p": 0.094
+        },
+        "is_knee": {
+          "hr": 1.24,
+          "ci_low": 0.962,
+          "ci_high": 1.598,
+          "p": 0.0961
+        },
+        "is_large_oem": {
+          "hr": 1.445,
+          "ci_low": 1.073,
+          "ci_high": 1.946,
+          "p": 0.0154
+        },
+        "hr_arch": {
+          "hr": 1.437,
+          "ci_low": 1.113,
+          "ci_high": 1.855,
+          "p": 0.0054
+        },
+        "log_n_pred": {
+          "hr": 1.13,
+          "ci_low": 0.942,
+          "ci_high": 1.355,
+          "p": 0.188
+        }
+      }
+    },
+    "ag_dir_within_applicant": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.6112,
+      "concordance_se": 0.0201,
+      "terms": {
+        "tainted": {
+          "hr": 0.832,
+          "ci_low": 0.632,
+          "ci_high": 1.095,
+          "p": 0.1887
+        },
+        "is_knee": {
+          "hr": 1.335,
+          "ci_low": 1.046,
+          "ci_high": 1.703,
+          "p": 0.0203
+        },
+        "hr_arch": {
+          "hr": 1.429,
+          "ci_low": 1.102,
+          "ci_high": 1.853,
+          "p": 0.0072
+        },
+        "log_n_pred": {
+          "hr": 1.407,
+          "ci_low": 1.178,
+          "ci_high": 1.68,
+          "p": 0.0002
+        },
+        "factor(era)2009-2014": {
+          "hr": 1.007,
+          "ci_low": 0.731,
+          "ci_high": 1.389,
+          "p": 0.9638
+        },
+        "factor(era)2015-2020": {
+          "hr": 0.747,
+          "ci_low": 0.496,
+          "ci_high": 1.124,
+          "p": 0.1617
+        },
+        "factor(era)2021-2026": {
+          "hr": 0.523,
+          "ci_low": 0.275,
+          "ci_high": 0.995,
+          "p": 0.0482
+        }
+      }
+    },
+    "ag_dir_product_code_strata": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.583,
+      "concordance_se": 0.0319,
+      "terms": {
+        "tainted": {
+          "hr": 1.224,
+          "ci_low": 0.959,
+          "ci_high": 1.563,
+          "p": 0.1042
+        },
+        "is_large_oem": {
+          "hr": 1.515,
+          "ci_low": 1,
+          "ci_high": 2.295,
+          "p": 0.0498
+        },
+        "hr_arch": {
+          "hr": 1.396,
+          "ci_low": 1.027,
+          "ci_high": 1.899,
+          "p": 0.0332
+        },
+        "log_n_pred": {
+          "hr": 1.118,
+          "ci_low": 0.906,
+          "ci_high": 1.379,
+          "p": 0.2974
+        }
+      }
+    },
+    "ag_dir_mfr_cluster_robust": {
+      "n": 1766,
+      "nevent": 326,
+      "concordance": 0.5952,
+      "concordance_se": 0.0221,
+      "terms": {
+        "tainted": {
+          "hr": 1.323,
+          "ci_low": 1.028,
+          "ci_high": 1.704,
+          "p": 0.0298
+        },
+        "is_knee": {
+          "hr": 1.227,
+          "ci_low": 1.065,
+          "ci_high": 1.415,
+          "p": 0.0047
+        },
+        "is_large_oem": {
+          "hr": 1.419,
+          "ci_low": 0.9,
+          "ci_high": 2.238,
+          "p": 0.1317
+        },
+        "hr_arch": {
+          "hr": 1.447,
+          "ci_low": 1.172,
+          "ci_high": 1.785,
+          "p": 0.0006
+        }
+      }
+    },
+    "ag_dir_coarse_frailty": {
+      "n": 1766,
+      "nevent": 326,
+      "terms": {
+        "tainted": {
+          "hr": 1.138,
+          "ci_low": 0.882,
+          "ci_high": 1.469,
+          "p": 0.3206
+        }
+      }
+    },
+    "ag_dir_lag30": {
+      "n": 1765,
+      "nevent": 326,
+      "concordance": 0.596,
+      "concordance_se": 0.0214,
+      "terms": {
+        "tainted": {
+          "hr": 1.166,
+          "ci_low": 0.858,
+          "ci_high": 1.584,
+          "p": 0.3264
+        },
+        "is_knee": {
+          "hr": 1.259,
+          "ci_low": 1.025,
+          "ci_high": 1.546,
+          "p": 0.0282
+        },
+        "is_large_oem": {
+          "hr": 1.451,
+          "ci_low": 0.933,
+          "ci_high": 2.258,
+          "p": 0.0987
+        },
+        "hr_arch": {
+          "hr": 1.441,
+          "ci_low": 1.063,
+          "ci_high": 1.954,
+          "p": 0.0186
+        },
+        "log_n_pred": {
+          "hr": 1.146,
+          "ci_low": 0.928,
+          "ci_high": 1.416,
+          "p": 0.2052
+        }
+      }
+    },
+    "ag_dir_lag180": {
+      "n": 1795,
+      "nevent": 326,
+      "concordance": 0.5964,
+      "concordance_se": 0.0213,
+      "terms": {
+        "tainted": {
+          "hr": 1.178,
+          "ci_low": 0.87,
+          "ci_high": 1.594,
+          "p": 0.289
+        },
+        "is_knee": {
+          "hr": 1.256,
+          "ci_low": 1.025,
+          "ci_high": 1.539,
+          "p": 0.0278
+        },
+        "is_large_oem": {
+          "hr": 1.45,
+          "ci_low": 0.933,
+          "ci_high": 2.254,
+          "p": 0.0983
+        },
+        "hr_arch": {
+          "hr": 1.441,
+          "ci_low": 1.062,
+          "ci_high": 1.955,
+          "p": 0.0189
+        },
+        "log_n_pred": {
+          "hr": 1.143,
+          "ci_low": 0.925,
+          "ci_high": 1.413,
+          "p": 0.2149
+        }
+      }
+    },
+    "ag_dir_high_risk_outcome": {
+      "n": 1766,
+      "nevent": 214,
+      "concordance": 0.6087,
+      "concordance_se": 0.0262,
+      "terms": {
+        "tainted": {
+          "hr": 1.302,
+          "ci_low": 0.868,
+          "ci_high": 1.954,
+          "p": 0.2022
+        },
+        "is_knee": {
+          "hr": 1.274,
+          "ci_low": 1.028,
+          "ci_high": 1.58,
+          "p": 0.0268
+        },
+        "is_large_oem": {
+          "hr": 1.51,
+          "ci_low": 1.033,
+          "ci_high": 2.207,
+          "p": 0.0334
+        },
+        "hr_arch": {
+          "hr": 1.424,
+          "ci_low": 0.987,
+          "ci_high": 2.056,
+          "p": 0.0589
+        },
+        "log_n_pred": {
+          "hr": 1.212,
+          "ci_low": 0.908,
+          "ci_high": 1.619,
+          "p": 0.1926
+        }
+      }
+    },
+    "ag_dir_admin_first_outcome": {
+      "n": 1766,
+      "nevent": 112,
+      "concordance": 0.5832,
+      "concordance_se": 0.0428,
+      "terms": {
+        "tainted": {
+          "hr": 1.163,
+          "ci_low": 0.785,
+          "ci_high": 1.723,
+          "p": 0.4525
+        },
+        "is_knee": {
+          "hr": 1.171,
+          "ci_low": 0.735,
+          "ci_high": 1.867,
+          "p": 0.506
+        },
+        "is_large_oem": {
+          "hr": 1.338,
+          "ci_low": 0.657,
+          "ci_high": 2.723,
+          "p": 0.422
+        },
+        "hr_arch": {
+          "hr": 1.46,
+          "ci_low": 0.951,
+          "ci_high": 2.243,
+          "p": 0.084
+        },
+        "log_n_pred": {
+          "hr": 0.993,
+          "ci_low": 0.712,
+          "ci_high": 1.386,
+          "p": 0.9689
+        }
+      }
+    },
+    "ag_dir_ever_high_risk_ignoring_competing": {
+      "n": 1781,
+      "nevent": 243,
+      "concordance": 0.6167,
+      "concordance_se": 0.0258,
+      "terms": {
+        "tainted": {
+          "hr": 1.276,
+          "ci_low": 0.846,
+          "ci_high": 1.927,
+          "p": 0.2454
+        },
+        "is_knee": {
+          "hr": 1.416,
+          "ci_low": 1.134,
+          "ci_high": 1.768,
+          "p": 0.0021
+        },
+        "is_large_oem": {
+          "hr": 1.534,
+          "ci_low": 1.028,
+          "ci_high": 2.291,
+          "p": 0.0364
+        },
+        "hr_arch": {
+          "hr": 1.421,
+          "ci_low": 1.017,
+          "ci_high": 1.985,
+          "p": 0.0394
+        },
+        "log_n_pred": {
+          "hr": 1.264,
+          "ci_low": 0.95,
+          "ci_high": 1.681,
+          "p": 0.1077
+        }
+      }
+    },
+    "ag_any_ancestor_saturated": {
+      "n": 1604,
+      "nevent": 326,
+      "concordance": 0.5957,
+      "concordance_se": 0.0223,
+      "terms": {
+        "tainted": {
+          "hr": 0.877,
+          "ci_low": 0.576,
+          "ci_high": 1.336,
+          "p": 0.5415
+        },
+        "is_knee": {
+          "hr": 1.329,
+          "ci_low": 1.09,
+          "ci_high": 1.621,
+          "p": 0.005
+        },
+        "is_large_oem": {
+          "hr": 1.468,
+          "ci_low": 0.936,
+          "ci_high": 2.302,
+          "p": 0.0944
+        },
+        "hr_arch": {
+          "hr": 1.456,
+          "ci_low": 1.07,
+          "ci_high": 1.983,
+          "p": 0.017
+        },
+        "log_n_pred": {
+          "hr": 1.203,
+          "ci_low": 0.975,
+          "ci_high": 1.485,
+          "p": 0.0843
+        }
+      }
+    },
+    "ag_dir_hip_only": {
+      "n": 990,
+      "nevent": 170,
+      "concordance": 0.5704,
+      "concordance_se": 0.0282,
+      "terms": {
+        "tainted": {
+          "hr": 1.34,
+          "ci_low": 0.904,
+          "ci_high": 1.986,
+          "p": 0.1454
+        },
+        "is_large_oem": {
+          "hr": 1.313,
+          "ci_low": 0.798,
+          "ci_high": 2.161,
+          "p": 0.2841
+        },
+        "hr_arch": {
+          "hr": 1.412,
+          "ci_low": 1.002,
+          "ci_high": 1.99,
+          "p": 0.0486
+        },
+        "log_n_pred": {
+          "hr": 1.009,
+          "ci_low": 0.761,
+          "ci_high": 1.336,
+          "p": 0.9526
+        }
+      }
+    },
+    "ag_dir_knee_only": {
+      "n": 776,
+      "nevent": 156,
+      "concordance": 0.6099,
+      "concordance_se": 0.0331,
+      "terms": {
+        "tainted": {
+          "hr": 1.151,
+          "ci_low": 0.8,
+          "ci_high": 1.657,
+          "p": 0.4494
+        },
+        "is_large_oem": {
+          "hr": 1.615,
+          "ci_low": 1.011,
+          "ci_high": 2.58,
+          "p": 0.045
+        },
+        "hr_arch": {
+          "hr": 1.471,
+          "ci_low": 0.976,
+          "ci_high": 2.219,
+          "p": 0.0654
+        },
+        "log_n_pred": {
+          "hr": 1.285,
+          "ci_low": 1.005,
+          "ci_high": 1.642,
+          "p": 0.0453
+        }
+      }
+    },
+    "ag_dir_joint_interaction_p": 0.9976,
+    "ag_dir_2013_class12_verified": {
+      "n": 952,
+      "nevent": 121,
+      "concordance": 0.6541,
+      "concordance_se": 0.0424,
+      "terms": {
+        "tainted": {
+          "hr": 1.451,
+          "ci_low": 0.925,
+          "ci_high": 2.275,
+          "p": 0.1053
+        },
+        "is_knee": {
+          "hr": 1.589,
+          "ci_low": 1.087,
+          "ci_high": 2.324,
+          "p": 0.0169
+        },
+        "is_large_oem": {
+          "hr": 1.673,
+          "ci_low": 0.862,
+          "ci_high": 3.247,
+          "p": 0.1284
+        },
+        "hr_arch": {
+          "hr": 1.456,
+          "ci_low": 0.826,
+          "ci_high": 2.568,
+          "p": 0.1939
+        },
+        "log_n_pred": {
+          "hr": 1.247,
+          "ci_low": 0.893,
+          "ci_high": 1.74,
+          "p": 0.1947
+        }
+      }
+    },
+    "baseline_dir_2003": {
+      "n": 1446,
+      "nevent": 326,
+      "concordance": 0.5931,
+      "concordance_se": 0.0216,
+      "terms": {
+        "baseline_tainted_direct": {
+          "hr": 1.028,
+          "ci_low": 0.748,
+          "ci_high": 1.415,
+          "p": 0.8634
+        },
+        "is_knee": {
+          "hr": 1.298,
+          "ci_low": 1.075,
+          "ci_high": 1.567,
+          "p": 0.0068
+        },
+        "is_large_oem": {
+          "hr": 1.462,
+          "ci_low": 0.932,
+          "ci_high": 2.293,
+          "p": 0.0983
+        },
+        "hr_arch": {
+          "hr": 1.45,
+          "ci_low": 1.061,
+          "ci_high": 1.983,
+          "p": 0.0198
+        },
+        "log_n_pred": {
+          "hr": 1.178,
+          "ci_low": 0.953,
+          "ci_high": 1.455,
+          "p": 0.1299
+        }
+      }
+    },
+    "baseline_dir_2012_mature": {
+      "n": 938,
+      "nevent": 141,
+      "concordance": 0.6424,
+      "concordance_se": 0.0393,
+      "terms": {
+        "baseline_tainted_direct": {
+          "hr": 1.18,
+          "ci_low": 0.761,
+          "ci_high": 1.828,
+          "p": 0.4592
+        },
+        "is_knee": {
+          "hr": 1.638,
+          "ci_low": 1.146,
+          "ci_high": 2.342,
+          "p": 0.0068
+        },
+        "is_large_oem": {
+          "hr": 1.866,
+          "ci_low": 1.054,
+          "ci_high": 3.303,
+          "p": 0.0323
+        },
+        "hr_arch": {
+          "hr": 1.472,
+          "ci_low": 0.904,
+          "ci_high": 2.398,
+          "p": 0.1203
+        },
+        "log_n_pred": {
+          "hr": 1.246,
+          "ci_low": 0.912,
+          "ci_high": 1.701,
+          "p": 0.1665
+        }
+      }
+    },
+    "baseline_dir_2015_modern": {
+      "n": 696,
+      "nevent": 91,
+      "concordance": 0.6521,
+      "concordance_se": 0.0449,
+      "terms": {
+        "baseline_tainted_direct": {
+          "hr": 1.256,
+          "ci_low": 0.778,
+          "ci_high": 2.028,
+          "p": 0.3516
+        },
+        "is_knee": {
+          "hr": 1.588,
+          "ci_low": 1.047,
+          "ci_high": 2.407,
+          "p": 0.0295
+        },
+        "is_large_oem": {
+          "hr": 1.571,
+          "ci_low": 0.751,
+          "ci_high": 3.283,
+          "p": 0.23
+        },
+        "hr_arch": {
+          "hr": 1.676,
+          "ci_low": 0.939,
+          "ci_high": 2.99,
+          "p": 0.0805
+        },
+        "log_n_pred": {
+          "hr": 1.292,
+          "ci_low": 0.943,
+          "ci_high": 1.771,
+          "p": 0.1113
+        }
+      }
+    },
+    "baseline_dir_2013_class12_verified": {
+      "n": 850,
+      "nevent": 121,
+      "concordance": 0.646,
+      "concordance_se": 0.0434,
+      "terms": {
+        "baseline_tainted_direct": {
+          "hr": 1.151,
+          "ci_low": 0.739,
+          "ci_high": 1.792,
+          "p": 0.5336
+        },
+        "is_knee": {
+          "hr": 1.633,
+          "ci_low": 1.108,
+          "ci_high": 2.405,
+          "p": 0.0132
+        },
+        "is_large_oem": {
+          "hr": 1.733,
+          "ci_low": 0.891,
+          "ci_high": 3.369,
+          "p": 0.105
+        },
+        "hr_arch": {
+          "hr": 1.475,
+          "ci_low": 0.84,
+          "ci_high": 2.59,
+          "p": 0.1765
+        },
+        "log_n_pred": {
+          "hr": 1.309,
+          "ci_low": 0.945,
+          "ci_high": 1.812,
+          "p": 0.1052
+        }
+      }
+    },
+    "depth_model": {
+      "n": 1446,
+      "nevent": 326,
+      "concordance": 0.5942,
+      "concordance_se": 0.016,
+      "terms": {
+        "depth_grpGen_2_3": {
+          "hr": 1.339,
+          "ci_low": 0.886,
+          "ci_high": 2.024,
+          "p": 0.1654
+        },
+        "depth_grpGen_4_6": {
+          "hr": 1.205,
+          "ci_low": 0.796,
+          "ci_high": 1.824,
+          "p": 0.3778
+        },
+        "depth_grpGen_7plus": {
+          "hr": 0.923,
+          "ci_low": 0.584,
+          "ci_high": 1.458,
+          "p": 0.7309
+        },
+        "is_knee": {
+          "hr": 1.275,
+          "ci_low": 1.023,
+          "ci_high": 1.588,
+          "p": 0.0306
+        },
+        "is_large_oem": {
+          "hr": 1.377,
+          "ci_low": 1.079,
+          "ci_high": 1.757,
+          "p": 0.0102
+        },
+        "hr_arch": {
+          "hr": 1.447,
+          "ci_low": 1.146,
+          "ci_high": 1.826,
+          "p": 0.0019
+        }
+      }
+    },
+    "lineage_age_and_crosscode_model": {
+      "n": 1446,
+      "nevent": 326,
+      "concordance": 0.5846,
+      "concordance_se": 0.0167,
+      "terms": {
+        "lineage_age_10yr": {
+          "hr": 1.044,
+          "ci_low": 0.885,
+          "ci_high": 1.232,
+          "p": 0.6107
+        },
+        "cross_code_jump": {
+          "hr": 1.09,
+          "ci_low": 0.867,
+          "ci_high": 1.37,
+          "p": 0.4603
+        },
+        "is_knee": {
+          "hr": 1.329,
+          "ci_low": 1.063,
+          "ci_high": 1.661,
+          "p": 0.0125
+        },
+        "is_large_oem": {
+          "hr": 1.445,
+          "ci_low": 1.133,
+          "ci_high": 1.842,
+          "p": 0.003
+        },
+        "hr_arch": {
+          "hr": 1.458,
+          "ci_low": 1.153,
+          "ci_high": 1.845,
+          "p": 0.0017
+        }
+      }
+    },
+    "unlinked_missingness_audit": {
+      "n": 1605,
+      "nevent": 364,
+      "concordance": 0.5894,
+      "concordance_se": 0.0151,
+      "terms": {
+        "unlinked": {
+          "hr": 0.922,
+          "ci_low": 0.651,
+          "ci_high": 1.305,
+          "p": 0.6457
+        },
+        "is_knee": {
+          "hr": 1.348,
+          "ci_low": 1.097,
+          "ci_high": 1.657,
+          "p": 0.0046
+        },
+        "is_large_oem": {
+          "hr": 1.562,
+          "ci_low": 1.25,
+          "ci_high": 1.951,
+          "p": 0.0001
+        },
+        "hr_arch": {
+          "hr": 1.378,
+          "ci_low": 1.104,
+          "ci_high": 1.721,
+          "p": 0.0045
+        }
+      }
+    },
+    "zph_primary": [
+      {
+        "term": "tainted",
+        "chisq": 1.069,
+        "p": 0.3012
+      },
+      {
+        "term": "is_knee",
+        "chisq": 0.002,
+        "p": 0.9664
+      },
+      {
+        "term": "is_large_oem",
+        "chisq": 3.817,
+        "p": 0.0507
+      },
+      {
+        "term": "hr_arch",
+        "chisq": 0.394,
+        "p": 0.5302
+      },
+      {
+        "term": "log_n_pred",
+        "chisq": 0.001,
+        "p": 0.9762
+      },
+      {
+        "term": "GLOBAL",
+        "chisq": 5.583,
+        "p": 0.3489
+      }
+    ],
+    "simon_makuch_direct_clean": {
+      "yr_3": {
+        "cum_inc_pct": 6.94,
+        "ci_low_pct": 5.11,
+        "ci_high_pct": 8.74,
+        "n_risk": 600
+      },
+      "yr_5": {
+        "cum_inc_pct": 11.39,
+        "ci_low_pct": 8.95,
+        "ci_high_pct": 13.76,
+        "n_risk": 475
+      },
+      "yr_10": {
+        "cum_inc_pct": 18.84,
+        "ci_low_pct": 15.4,
+        "ci_high_pct": 22.14,
+        "n_risk": 249
+      },
+      "yr_15": {
+        "cum_inc_pct": 25.4,
+        "ci_low_pct": 20.86,
+        "ci_high_pct": 29.68,
+        "n_risk": 127
+      }
+    },
+    "simon_makuch_direct_tainted": {
+      "yr_3": {
+        "cum_inc_pct": 9.25,
+        "ci_low_pct": 6.94,
+        "ci_high_pct": 11.51,
+        "n_risk": 600
+      },
+      "yr_5": {
+        "cum_inc_pct": 15.44,
+        "ci_low_pct": 12.58,
+        "ci_high_pct": 18.2,
+        "n_risk": 557
+      },
+      "yr_10": {
+        "cum_inc_pct": 24.38,
+        "ci_low_pct": 20.94,
+        "ci_high_pct": 27.67,
+        "n_risk": 421
+      },
+      "yr_15": {
+        "cum_inc_pct": 32.11,
+        "ci_low_pct": 28.08,
+        "ci_high_pct": 35.92,
+        "n_risk": 201
+      }
+    },
+    "e_value_point": 1.61,
+    "e_value_ci_low": 1,
+    "primary_specification": "Applicant-cluster robust Andersen-Gill Cox, adjusted for joint, Big-4 manufacturer, corrected design class, and log direct-predicate count, stratified by clearance era"
+  },
+  "architecture_and_pathway": {
+    "n_total_ge2003": 1623,
+    "n_events_any": 371,
+    "n_events_high_risk": 275,
+    "cox_design_families": {
+      "n": 1623,
+      "nevent": 371,
+      "concordance": 0.5909,
+      "concordance_se": 0.0227,
+      "terms": {
+        "design_refUncemented / Porous Hip": {
+          "hr": 0.917,
+          "ci_low": 0.626,
+          "ci_high": 1.343,
+          "p": 0.6554
+        },
+        "design_refCeramic Bearing Hip": {
+          "hr": 1.061,
+          "ci_low": 0.699,
+          "ci_high": 1.61,
+          "p": 0.7807
+        },
+        "design_refHemiarthroplasty / Bipolar Hip": {
+          "hr": 1.067,
+          "ci_low": 0.539,
+          "ci_high": 2.113,
+          "p": 0.8517
+        },
+        "design_refMetal-on-Metal / Metal Acetabular": {
+          "hr": 1.241,
+          "ci_low": 0.721,
+          "ci_high": 2.136,
+          "p": 0.4349
+        },
+        "design_refModular-Neck / Dual-Taper Hip": {
+          "hr": 1.021,
+          "ci_low": 0.533,
+          "ci_high": 1.954,
+          "p": 0.9507
+        },
+        "design_refDual-Mobility Hip": {
+          "hr": 2.12,
+          "ci_low": 1.112,
+          "ci_high": 4.042,
+          "p": 0.0224
+        },
+        "design_refCemented Standard Knee": {
+          "hr": 1.208,
+          "ci_low": 0.834,
+          "ci_high": 1.748,
+          "p": 0.3178
+        },
+        "design_refUncemented / Porous Knee": {
+          "hr": 1.577,
+          "ci_low": 1.032,
+          "ci_high": 2.41,
+          "p": 0.0354
+        },
+        "design_refAntioxidant / Additive Polyethylene": {
+          "hr": 1.5,
+          "ci_low": 0.745,
+          "ci_high": 3.022,
+          "p": 0.2562
+        },
+        "design_refConstrained / Revision Arthroplasty": {
+          "hr": 1.732,
+          "ci_low": 1.096,
+          "ci_high": 2.738,
+          "p": 0.0187
+        },
+        "is_pma": {
+          "hr": 1.517,
+          "ci_low": 0.617,
+          "ci_high": 3.727,
+          "p": 0.3636
+        },
+        "is_large_oem": {
+          "hr": 1.529,
+          "ci_low": 1.044,
+          "ci_high": 2.238,
+          "p": 0.0291
+        }
+      }
+    },
+    "cox_indicators_any": {
+      "n": 1623,
+      "nevent": 371,
+      "concordance": 0.5931,
+      "concordance_se": 0.0199,
+      "terms": {
+        "is_pma": {
+          "hr": 1.636,
+          "ci_low": 0.687,
+          "ci_high": 3.895,
+          "p": 0.2664
+        },
+        "is_knee": {
+          "hr": 1.412,
+          "ci_low": 1.113,
+          "ci_high": 1.792,
+          "p": 0.0045
+        },
+        "is_large_oem": {
+          "hr": 1.572,
+          "ci_low": 1.071,
+          "ci_high": 2.308,
+          "p": 0.0209
+        },
+        "is_mom": {
+          "hr": 1.242,
+          "ci_low": 0.754,
+          "ci_high": 2.046,
+          "p": 0.3945
+        },
+        "is_dual_mob": {
+          "hr": 2.153,
+          "ci_low": 1.052,
+          "ci_high": 4.408,
+          "p": 0.0358
+        },
+        "is_constrained_rev": {
+          "hr": 1.332,
+          "ci_low": 0.877,
+          "ci_high": 2.022,
+          "p": 0.1785
+        },
+        "is_antiox_pe": {
+          "hr": 1.217,
+          "ci_low": 0.702,
+          "ci_high": 2.111,
+          "p": 0.4837
+        },
+        "is_mod_neck": {
+          "hr": 1.089,
+          "ci_low": 0.733,
+          "ci_high": 1.619,
+          "p": 0.6731
+        }
+      }
+    },
+    "cox_indicators_high_risk": {
+      "n": 1623,
+      "nevent": 275,
+      "concordance": 0.6016,
+      "concordance_se": 0.022,
+      "terms": {
+        "is_pma": {
+          "hr": 1.462,
+          "ci_low": 0.547,
+          "ci_high": 3.907,
+          "p": 0.4487
+        },
+        "is_knee": {
+          "hr": 1.596,
+          "ci_low": 1.253,
+          "ci_high": 2.032,
+          "p": 0.0001
+        },
+        "is_large_oem": {
+          "hr": 1.644,
+          "ci_low": 1.142,
+          "ci_high": 2.368,
+          "p": 0.0075
+        },
+        "is_mom": {
+          "hr": 1.343,
+          "ci_low": 0.738,
+          "ci_high": 2.443,
+          "p": 0.3339
+        },
+        "is_dual_mob": {
+          "hr": 1.054,
+          "ci_low": 0.454,
+          "ci_high": 2.447,
+          "p": 0.9035
+        },
+        "is_constrained_rev": {
+          "hr": 1.274,
+          "ci_low": 0.786,
+          "ci_high": 2.065,
+          "p": 0.3264
+        },
+        "is_antiox_pe": {
+          "hr": 1.302,
+          "ci_low": 0.563,
+          "ci_high": 3.011,
+          "p": 0.5373
+        },
+        "is_mod_neck": {
+          "hr": 1.209,
+          "ci_low": 0.669,
+          "ci_high": 2.184,
+          "p": 0.5302
+        }
+      }
+    },
+    "design_family_km": {
+      "Cemented Standard Hip": {
+        "n": 217,
+        "events_any": 40,
+        "events_high_risk": 23,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 4.95,
+            "ci_low_pct": 1.91,
+            "ci_high_pct": 7.9,
+            "n_risk": 186
+          },
+          "yr_5": {
+            "cum_inc_pct": 11.8,
+            "ci_low_pct": 7.14,
+            "ci_high_pct": 16.22,
+            "n_risk": 158
+          },
+          "yr_10": {
+            "cum_inc_pct": 21.03,
+            "ci_low_pct": 14.46,
+            "ci_high_pct": 27.09,
+            "n_risk": 87
+          }
+        }
+      },
+      "Uncemented / Porous Hip": {
+        "n": 330,
+        "events_any": 58,
+        "events_high_risk": 41,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 6.68,
+            "ci_low_pct": 3.87,
+            "ci_high_pct": 9.4,
+            "n_risk": 274
+          },
+          "yr_5": {
+            "cum_inc_pct": 11.61,
+            "ci_low_pct": 7.9,
+            "ci_high_pct": 15.16,
+            "n_risk": 237
+          },
+          "yr_10": {
+            "cum_inc_pct": 17.46,
+            "ci_low_pct": 12.83,
+            "ci_high_pct": 21.85,
+            "n_risk": 172
+          }
+        }
+      },
+      "Ceramic Bearing Hip": {
+        "n": 112,
+        "events_any": 28,
+        "events_high_risk": 17,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 1.83,
+            "ci_low_pct": 0,
+            "ci_high_pct": 4.31,
+            "n_risk": 105
+          },
+          "yr_5": {
+            "cum_inc_pct": 9.48,
+            "ci_low_pct": 3.71,
+            "ci_high_pct": 14.9,
+            "n_risk": 92
+          },
+          "yr_10": {
+            "cum_inc_pct": 19.8,
+            "ci_low_pct": 11.59,
+            "ci_high_pct": 27.25,
+            "n_risk": 70
+          }
+        }
+      },
+      "Hemiarthroplasty / Bipolar Hip": {
+        "n": 52,
+        "events_any": 10,
+        "events_high_risk": 10,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 5.94,
+            "ci_low_pct": 0,
+            "ci_high_pct": 12.24,
+            "n_risk": 44
+          },
+          "yr_5": {
+            "cum_inc_pct": 8.12,
+            "ci_low_pct": 0.14,
+            "ci_high_pct": 15.47,
+            "n_risk": 40
+          },
+          "yr_10": {
+            "cum_inc_pct": 10.42,
+            "ci_low_pct": 1.3,
+            "ci_high_pct": 18.7,
+            "n_risk": 29
+          }
+        }
+      },
+      "Metal-on-Metal / Metal Acetabular": {
+        "n": 90,
+        "events_any": 27,
+        "events_high_risk": 22,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 7.87,
+            "ci_low_pct": 2.1,
+            "ci_high_pct": 13.29,
+            "n_risk": 81
+          },
+          "yr_5": {
+            "cum_inc_pct": 16.96,
+            "ci_low_pct": 8.76,
+            "ci_high_pct": 24.43,
+            "n_risk": 73
+          },
+          "yr_10": {
+            "cum_inc_pct": 27.43,
+            "ci_low_pct": 17.44,
+            "ci_high_pct": 36.22,
+            "n_risk": 62
+          }
+        }
+      },
+      "Modular-Neck / Dual-Taper Hip": {
+        "n": 30,
+        "events_any": 6,
+        "events_high_risk": 6,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 10.49,
+            "ci_low_pct": 0,
+            "ci_high_pct": 21.07,
+            "n_risk": 25
+          },
+          "yr_5": {
+            "cum_inc_pct": 10.49,
+            "ci_low_pct": 0,
+            "ci_high_pct": 21.07,
+            "n_risk": 25
+          },
+          "yr_10": {
+            "cum_inc_pct": 23.25,
+            "ci_low_pct": 4.77,
+            "ci_high_pct": 38.15,
+            "n_risk": 17
+          }
+        }
+      },
+      "Dual-Mobility Hip": {
+        "n": 48,
+        "events_any": 15,
+        "events_high_risk": 6,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 15.1,
+            "ci_low_pct": 4.11,
+            "ci_high_pct": 24.84,
+            "n_risk": 35
+          },
+          "yr_5": {
+            "cum_inc_pct": 25.43,
+            "ci_low_pct": 11.06,
+            "ci_high_pct": 37.47,
+            "n_risk": 27
+          },
+          "yr_10": {
+            "cum_inc_pct": 37.22,
+            "ci_low_pct": 18.14,
+            "ci_high_pct": 51.85,
+            "n_risk": 12
+          }
+        }
+      },
+      "Cemented Standard Knee": {
+        "n": 357,
+        "events_any": 73,
+        "events_high_risk": 61,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 9.6,
+            "ci_low_pct": 6.43,
+            "ci_high_pct": 12.67,
+            "n_risk": 289
+          },
+          "yr_5": {
+            "cum_inc_pct": 13.24,
+            "ci_low_pct": 9.5,
+            "ci_high_pct": 16.82,
+            "n_risk": 251
+          },
+          "yr_10": {
+            "cum_inc_pct": 18.14,
+            "ci_low_pct": 13.63,
+            "ci_high_pct": 22.43,
+            "n_risk": 163
+          }
+        }
+      },
+      "Uncemented / Porous Knee": {
+        "n": 154,
+        "events_any": 44,
+        "events_high_risk": 34,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 11.37,
+            "ci_low_pct": 5.94,
+            "ci_high_pct": 16.48,
+            "n_risk": 111
+          },
+          "yr_5": {
+            "cum_inc_pct": 13.78,
+            "ci_low_pct": 7.79,
+            "ci_high_pct": 19.38,
+            "n_risk": 99
+          },
+          "yr_10": {
+            "cum_inc_pct": 26.29,
+            "ci_low_pct": 17.81,
+            "ci_high_pct": 33.89,
+            "n_risk": 66
+          }
+        }
+      },
+      "Antioxidant / Additive Polyethylene": {
+        "n": 58,
+        "events_any": 16,
+        "events_high_risk": 15,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 9.07,
+            "ci_low_pct": 1.16,
+            "ci_high_pct": 16.36,
+            "n_risk": 48
+          },
+          "yr_5": {
+            "cum_inc_pct": 14.88,
+            "ci_low_pct": 4.79,
+            "ci_high_pct": 23.9,
+            "n_risk": 44
+          },
+          "yr_10": {
+            "cum_inc_pct": 23.38,
+            "ci_low_pct": 10.76,
+            "ci_high_pct": 34.21,
+            "n_risk": 32
+          }
+        }
+      },
+      "Constrained / Revision Arthroplasty": {
+        "n": 175,
+        "events_any": 54,
+        "events_high_risk": 40,
+        "km": {
+          "yr_3": {
+            "cum_inc_pct": 10.36,
+            "ci_low_pct": 5.56,
+            "ci_high_pct": 14.92,
+            "n_risk": 137
+          },
+          "yr_5": {
+            "cum_inc_pct": 19.92,
+            "ci_low_pct": 13.35,
+            "ci_high_pct": 25.99,
+            "n_risk": 112
+          },
+          "yr_10": {
+            "cum_inc_pct": 32.93,
+            "ci_low_pct": 24.55,
+            "ci_high_pct": 40.38,
+            "n_risk": 69
+          }
+        }
+      }
+    }
+  },
+  "competing_risks_fine_gray": {
+    "status_counts_ge2003": {
+      "censored": 1252,
+      "high_clinical_risk_first": 243,
+      "admin_labeling_first": 128
+    },
+    "cif_overall_high_risk": {
+      "yr_3": {
+        "cif_pct": 5.13,
+        "ci_low_pct": 4.03,
+        "ci_high_pct": 6.24
+      },
+      "yr_5": {
+        "cif_pct": 8.78,
+        "ci_low_pct": 7.33,
+        "ci_high_pct": 10.22
+      },
+      "yr_10": {
+        "cif_pct": 13.92,
+        "ci_low_pct": 12.06,
+        "ci_high_pct": 15.78
+      },
+      "yr_15": {
+        "cif_pct": 19.31,
+        "ci_low_pct": 16.96,
+        "ci_high_pct": 21.65
+      }
+    },
+    "cif_overall_admin": {
+      "yr_3": {
+        "cif_pct": 2.9,
+        "ci_low_pct": 2.07,
+        "ci_high_pct": 3.74
+      },
+      "yr_5": {
+        "cif_pct": 4.91,
+        "ci_low_pct": 3.81,
+        "ci_high_pct": 6.01
+      },
+      "yr_10": {
+        "cif_pct": 8.09,
+        "ci_low_pct": 6.63,
+        "ci_high_pct": 9.55
+      },
+      "yr_15": {
+        "cif_pct": 9.32,
+        "ci_low_pct": 7.71,
+        "ci_high_pct": 10.93
+      }
+    },
+    "cif_hip_high_risk": {
+      "yr_3": {
+        "cif_pct": 3.73,
+        "ci_low_pct": 2.48,
+        "ci_high_pct": 4.99
+      },
+      "yr_5": {
+        "cif_pct": 8.38,
+        "ci_low_pct": 6.51,
+        "ci_high_pct": 10.25
+      },
+      "yr_10": {
+        "cif_pct": 12.46,
+        "ci_low_pct": 10.13,
+        "ci_high_pct": 14.78
+      },
+      "yr_15": {
+        "cif_pct": 16.95,
+        "ci_low_pct": 14.07,
+        "ci_high_pct": 19.83
+      }
+    },
+    "cif_knee_high_risk": {
+      "yr_3": {
+        "cif_pct": 7.03,
+        "ci_low_pct": 5.06,
+        "ci_high_pct": 8.99
+      },
+      "yr_5": {
+        "cif_pct": 9.26,
+        "ci_low_pct": 7,
+        "ci_high_pct": 11.51
+      },
+      "yr_10": {
+        "cif_pct": 15.94,
+        "ci_low_pct": 12.88,
+        "ci_high_pct": 19.01
+      },
+      "yr_15": {
+        "cif_pct": 22.73,
+        "ci_low_pct": 18.78,
+        "ci_high_pct": 26.69
+      }
+    },
+    "gray_test_joint_high_risk_p": 0.0146,
+    "cif_std_arch_high_risk": {
+      "yr_3": {
+        "cif_pct": 4.84,
+        "ci_low_pct": 3.6,
+        "ci_high_pct": 6.08
+      },
+      "yr_5": {
+        "cif_pct": 7.88,
+        "ci_low_pct": 6.3,
+        "ci_high_pct": 9.47
+      },
+      "yr_10": {
+        "cif_pct": 12.13,
+        "ci_low_pct": 10.11,
+        "ci_high_pct": 14.15
+      },
+      "yr_15": {
+        "cif_pct": 18.02,
+        "ci_low_pct": 15.33,
+        "ci_high_pct": 20.71
+      }
+    },
+    "cif_hr_arch_high_risk": {
+      "yr_3": {
+        "cif_pct": 6.03,
+        "ci_low_pct": 3.64,
+        "ci_high_pct": 8.42
+      },
+      "yr_5": {
+        "cif_pct": 11.42,
+        "ci_low_pct": 8.15,
+        "ci_high_pct": 14.68
+      },
+      "yr_10": {
+        "cif_pct": 19,
+        "ci_low_pct": 14.78,
+        "ci_high_pct": 23.21
+      },
+      "yr_15": {
+        "cif_pct": 22.98,
+        "ci_low_pct": 18.23,
+        "ci_high_pct": 27.73
+      }
+    },
+    "gray_test_arch_high_risk_p": 0.0317,
+    "fg_model_high_clinical_risk": {
+      "n": 1623,
+      "terms": {
+        "is_pma": {
+          "shr": 1.207,
+          "ci_low": 0.441,
+          "ci_high": 3.303,
+          "p": 0.71
+        },
+        "is_knee": {
+          "shr": 1.37,
+          "ci_low": 1.031,
+          "ci_high": 1.82,
+          "p": 0.03
+        },
+        "is_large_oem": {
+          "shr": 1.585,
+          "ci_low": 1.201,
+          "ci_high": 2.092,
+          "p": 0.0012
+        },
+        "is_mom": {
+          "shr": 1.078,
+          "ci_low": 0.638,
+          "ci_high": 1.819,
+          "p": 0.78
+        },
+        "is_dual_mob": {
+          "shr": 1.158,
+          "ci_low": 0.5,
+          "ci_high": 2.684,
+          "p": 0.73
+        },
+        "is_constrained_rev": {
+          "shr": 1.334,
+          "ci_low": 0.923,
+          "ci_high": 1.927,
+          "p": 0.13
+        },
+        "is_antiox_pe": {
+          "shr": 1.104,
+          "ci_low": 0.591,
+          "ci_high": 2.064,
+          "p": 0.76
+        },
+        "is_mod_neck": {
+          "shr": 1.362,
+          "ci_low": 0.666,
+          "ci_high": 2.785,
+          "p": 0.4
+        },
+        "factor(era)2009-2014": {
+          "shr": 0.973,
+          "ci_low": 0.722,
+          "ci_high": 1.312,
+          "p": 0.86
+        },
+        "factor(era)2015-2020": {
+          "shr": 0.657,
+          "ci_low": 0.441,
+          "ci_high": 0.978,
+          "p": 0.039
+        },
+        "factor(era)2021-2026": {
+          "shr": 0.69,
+          "ci_low": 0.392,
+          "ci_high": 1.213,
+          "p": 0.2
+        }
+      }
+    },
+    "fg_model_admin_labeling": {
+      "n": 1623,
+      "terms": {
+        "is_pma": {
+          "shr": 1.997,
+          "ci_low": 0.638,
+          "ci_high": 6.251,
+          "p": 0.23
+        },
+        "is_knee": {
+          "shr": 1.362,
+          "ci_low": 0.931,
+          "ci_high": 1.993,
+          "p": 0.11
+        },
+        "is_large_oem": {
+          "shr": 1.413,
+          "ci_low": 0.958,
+          "ci_high": 2.086,
+          "p": 0.081
+        },
+        "is_mom": {
+          "shr": 1.414,
+          "ci_low": 0.704,
+          "ci_high": 2.84,
+          "p": 0.33
+        },
+        "is_dual_mob": {
+          "shr": 3.557,
+          "ci_low": 1.687,
+          "ci_high": 7.5,
+          "p": 0.0009
+        },
+        "is_constrained_rev": {
+          "shr": 1.254,
+          "ci_low": 0.766,
+          "ci_high": 2.052,
+          "p": 0.37
+        },
+        "is_antiox_pe": {
+          "shr": 1.416,
+          "ci_low": 0.655,
+          "ci_high": 3.064,
+          "p": 0.38
+        },
+        "is_mod_neck": {
+          "shr": 0.574,
+          "ci_low": 0.146,
+          "ci_high": 2.253,
+          "p": 0.43
+        },
+        "factor(era)2009-2014": {
+          "shr": 0.886,
+          "ci_low": 0.56,
+          "ci_high": 1.404,
+          "p": 0.61
+        },
+        "factor(era)2015-2020": {
+          "shr": 1.158,
+          "ci_low": 0.718,
+          "ci_high": 1.868,
+          "p": 0.55
+        },
+        "factor(era)2021-2026": {
+          "shr": 1.148,
+          "ci_low": 0.576,
+          "ci_high": 2.29,
+          "p": 0.69
+        }
+      }
+    },
+    "fg_mature2012_direct_tainted_high_risk": {
+      "n": 938,
+      "terms": {
+        "baseline_tainted_direct": {
+          "shr": 1.13,
+          "ci_low": 0.708,
+          "ci_high": 1.805,
+          "p": 0.61
+        },
+        "is_knee": {
+          "shr": 1.775,
+          "ci_low": 1.109,
+          "ci_high": 2.84,
+          "p": 0.017
+        },
+        "is_large_oem": {
+          "shr": 2.173,
+          "ci_low": 1.369,
+          "ci_high": 3.448,
+          "p": 0.001
+        },
+        "hr_arch": {
+          "shr": 1.683,
+          "ci_low": 1.066,
+          "ci_high": 2.659,
+          "p": 0.026
+        },
+        "factor(era)2015-2020": {
+          "shr": 0.776,
+          "ci_low": 0.474,
+          "ci_high": 1.272,
+          "p": 0.31
+        },
+        "factor(era)2021-2026": {
+          "shr": 0.742,
+          "ci_low": 0.38,
+          "ci_high": 1.446,
+          "p": 0.38
+        }
+      }
+    },
+    "fg_mature2012_direct_tainted_admin": {
+      "n": 938,
+      "terms": {
+        "baseline_tainted_direct": {
+          "shr": 1.675,
+          "ci_low": 0.986,
+          "ci_high": 2.847,
+          "p": 0.056
+        },
+        "is_knee": {
+          "shr": 1.343,
+          "ci_low": 0.805,
+          "ci_high": 2.24,
+          "p": 0.26
+        },
+        "is_large_oem": {
+          "shr": 1.287,
+          "ci_low": 0.746,
+          "ci_high": 2.223,
+          "p": 0.36
+        },
+        "hr_arch": {
+          "shr": 1.209,
+          "ci_low": 0.689,
+          "ci_high": 2.12,
+          "p": 0.51
+        },
+        "factor(era)2015-2020": {
+          "shr": 1.291,
+          "ci_low": 0.725,
+          "ci_high": 2.297,
+          "p": 0.39
+        },
+        "factor(era)2021-2026": {
+          "shr": 1.014,
+          "ci_low": 0.436,
+          "ci_high": 2.356,
+          "p": 0.97
+        }
+      }
+    }
+  }
+}

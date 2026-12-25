@@ -1,0 +1,255 @@
+{
+  "admin_censor_date": "2026-10-28",
+  "concordance_audit_local_pdfs": {
+    "n_local_readable_pdfs": 17,
+    "n_devices_with_edge_overlap": 14,
+    "lineage_edges_replicated_by_direct_pdftotext": "45/49",
+    "lineage_edge_replication_pct": 91.8,
+    "local_anchored_edges_in_lineage": "45/49",
+    "local_edge_precision_vs_lineage_pct": 91.8,
+    "sample_rows": [
+      {
+        "k_number": "K142761",
+        "local_n": 14,
+        "lineage_n": 14,
+        "overlap_n": 14,
+        "local_preds": "K003666;K011623;K093472;K110087;K110290;K111481;K122305;K123705;K130128;K130343;K131647;K803126;K891454;K992234",
+        "lineage_preds": "K003666;K011623;K093472;K110087;K110290;K111481;K122305;K123705;K130128;K130343;K131647;K803126;K891454;K992234"
+      },
+      {
+        "k_number": "K032730",
+        "local_n": 11,
+        "lineage_n": 12,
+        "overlap_n": 11,
+        "local_preds": "K010988;K012967;K014072;K030972;K851422;K871867;K913231;K954935;K955296;K961939;K994078",
+        "lineage_preds": "K010988;K012967;K014072;K023437;K030972;K851422;K871867;K913231;K954935;K955296;K961939;K994078"
+      },
+      {
+        "k_number": "K160923",
+        "local_n": 4,
+        "lineage_n": 2,
+        "overlap_n": 2,
+        "local_preds": "K002747;K022902;K113848;K150790",
+        "lineage_preds": "K002747;K150790"
+      },
+      {
+        "k_number": "K070399",
+        "local_n": 1,
+        "lineage_n": 1,
+        "overlap_n": 1,
+        "local_preds": "K050327",
+        "lineage_preds": "K050327"
+      },
+      {
+        "k_number": "K243571",
+        "local_n": 2,
+        "lineage_n": 2,
+        "overlap_n": 2,
+        "local_preds": "K051516;K072121",
+        "lineage_preds": "K051516;K072121"
+      },
+      {
+        "k_number": "K031744",
+        "local_n": 1,
+        "lineage_n": 1,
+        "overlap_n": 1,
+        "local_preds": "K954598",
+        "lineage_preds": "K954598"
+      },
+      {
+        "k_number": "K220216",
+        "local_n": 3,
+        "lineage_n": 3,
+        "overlap_n": 3,
+        "local_preds": "K042959;K082239;K982918",
+        "lineage_preds": "K042959;K082239;K982918"
+      },
+      {
+        "k_number": "K030265",
+        "local_n": 1,
+        "lineage_n": 1,
+        "overlap_n": 1,
+        "local_preds": "K960658",
+        "lineage_preds": "K960658"
+      },
+      {
+        "k_number": "K191449",
+        "local_n": 2,
+        "lineage_n": 2,
+        "overlap_n": 2,
+        "local_preds": "K030153;K901240",
+        "lineage_preds": "K030153;K901240"
+      },
+      {
+        "k_number": "K153216",
+        "local_n": 2,
+        "lineage_n": 2,
+        "overlap_n": 2,
+        "local_preds": "K050637;K990369",
+        "lineage_preds": "K050637;K990369"
+      },
+      {
+        "k_number": "K052639",
+        "local_n": 1,
+        "lineage_n": 3,
+        "overlap_n": 1,
+        "local_preds": "K942028",
+        "lineage_preds": "K023085;K031734;K942028"
+      },
+      {
+        "k_number": "K051569",
+        "local_n": 2,
+        "lineage_n": 2,
+        "overlap_n": 2,
+        "local_preds": "K833175;K991990",
+        "lineage_preds": "K833175;K991990"
+      },
+      {
+        "k_number": "K142295",
+        "local_n": 1,
+        "lineage_n": 1,
+        "overlap_n": 1,
+        "local_preds": "K130610",
+        "lineage_preds": "K130610"
+      },
+      {
+        "k_number": "K203815",
+        "local_n": 4,
+        "lineage_n": 2,
+        "overlap_n": 2,
+        "local_preds": "K121029;K121056;K161520;K203090",
+        "lineage_preds": "K161520;K203090"
+      },
+      {
+        "k_number": "K111848",
+        "local_n": 0,
+        "lineage_n": 1,
+        "overlap_n": 0,
+        "local_preds": "",
+        "lineage_preds": "K011623"
+      }
+    ]
+  },
+  "total_510k_all_time": 3211,
+  "total_510k_ge2003": 1658,
+  "total_510k_ge2003_linked": 1492,
+  "linkage_rate_ge2003_pct": 90.0,
+  "total_pma_originals_all_time": 25,
+  "total_pma_originals_ge2003": 18,
+  "recalled_510k_ge2003_any": 374,
+  "recalled_510k_ge2003_high_risk": 279,
+  "recalled_510k_ge2003_linked_any": 336,
+  "recalled_pma_all_any": 8,
+  "recalled_pma_ge2003_any": 7,
+  "baseline_tainted_ge2003_linked_n": 1162,
+  "baseline_tainted_ge2003_linked_pct": 77.9,
+  "ever_distinct_tainted_ge2003_linked_n": 1344,
+  "ever_distinct_tainted_ge2003_linked_pct": 90.1,
+  "median_lineage_depth_linked": 6.0,
+  "max_lineage_depth_linked": 26,
+  "median_total_ancestors_linked": 28.0,
+  "max_total_ancestors_linked": 598,
+  "median_lineage_age_yrs_linked": 30.0,
+  "crude_recall_rate_by_baseline_tainted": {
+    "clean_at_clearance": 33.94,
+    "tainted_at_clearance": 19.28,
+    "clean_n": 330,
+    "tainted_n": 1162,
+    "clean_events": 112,
+    "tainted_events": 224
+  },
+  "crude_recall_rate_by_design_family_ge2003": {
+    "Antioxidant / Additive Polyethylene": {
+      "count": 58,
+      "sum": 16,
+      "mean": 0.27586206896551724,
+      "pct": 27.59
+    },
+    "Cemented Standard Hip": {
+      "count": 221,
+      "sum": 40,
+      "mean": 0.18099547511312217,
+      "pct": 18.1
+    },
+    "Cemented Standard Knee": {
+      "count": 385,
+      "sum": 77,
+      "mean": 0.2,
+      "pct": 20.0
+    },
+    "Ceramic Bearing Hip": {
+      "count": 99,
+      "sum": 24,
+      "mean": 0.24242424242424243,
+      "pct": 24.24
+    },
+    "Constrained / Revision Arthroplasty": {
+      "count": 179,
+      "sum": 54,
+      "mean": 0.3016759776536313,
+      "pct": 30.17
+    },
+    "Dual-Mobility Hip": {
+      "count": 50,
+      "sum": 15,
+      "mean": 0.3,
+      "pct": 30.0
+    },
+    "Hemiarthroplasty / Bipolar Hip": {
+      "count": 52,
+      "sum": 10,
+      "mean": 0.19230769230769232,
+      "pct": 19.23
+    },
+    "Metal-on-Metal / Metal Acetabular": {
+      "count": 89,
+      "sum": 27,
+      "mean": 0.30337078651685395,
+      "pct": 30.34
+    },
+    "Modular-Neck / Dual-Taper Hip": {
+      "count": 31,
+      "sum": 6,
+      "mean": 0.1935483870967742,
+      "pct": 19.35
+    },
+    "Uncemented / Porous Hip": {
+      "count": 330,
+      "sum": 58,
+      "mean": 0.17575757575757575,
+      "pct": 17.58
+    },
+    "Uncemented / Porous Knee": {
+      "count": 164,
+      "sum": 47,
+      "mean": 0.2865853658536585,
+      "pct": 28.66
+    }
+  },
+  "crude_recall_rate_by_depth_ge2003_linked": {
+    "Gen 1": {
+      "count": 112,
+      "sum": 30,
+      "mean": 0.26785714285714285,
+      "pct": 26.79
+    },
+    "Gen 2": {
+      "count": 136,
+      "sum": 48,
+      "mean": 0.35294117647058826,
+      "pct": 35.29
+    },
+    "Gen 3-4": {
+      "count": 254,
+      "sum": 85,
+      "mean": 0.3346456692913386,
+      "pct": 33.46
+    },
+    "Gen >=5": {
+      "count": 990,
+      "sum": 173,
+      "mean": 0.17474747474747473,
+      "pct": 17.47
+    }
+  }
+}

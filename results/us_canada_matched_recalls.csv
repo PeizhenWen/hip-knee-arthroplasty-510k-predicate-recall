@@ -1,0 +1,69 @@
+score,hc_nid,hc_ra_id,hc_title,hc_class,hc_start_date,hc_pub_date,hc_mfr,fda_event_id,fda_init_date,fda_posted_date,fda_class,fda_mfr,fda_codes,joint,shared_brands,jaccard,lag_days_hc_minus_fda,pub_lag_days_hc_minus_fda
+11.667,76313,RA-76313,GENESIS II Posterior Stabilized Femoral Sz 5 Left and LEGION NARROW PS OXIN Sz 5N Right,Type II,2024-10-02,2024-10-10,Smith & Nephew,95494,2024-10-02,2024-10-31,Class II,Smith & Nephew,JWH,Knee,genesis;legion,0.367,0,-21.0
+8.857,51912,,"  M/L Taper Reduced Neck Stems, M/L Taper Reduced Neck Extended Offset,M/L Taper with Kinectiv Stems,M/L Taper Standard ",Type II,2014-06-06,2014-06-18,Other,68390,2014-05-23,2014-07-10,Class II,Zimmer Biomet,LPH,Hip,kinectiv;m/l taper,0.286,14,-22.0
+8.571,53619,,  BIOMET VISION RINGLOC ACETABULAR SHELL W/PLUGS (2015-07-30) ,Type III,2015-07-30,2015-08-18,Zimmer Biomet,71850,2015-07-28,2015-08-29,Class II,Zimmer Biomet,LPH,Hip,ringloc,0.357,2,-11.0
+7.727,75403,RA-75403,"Nexgen CR-Flex Femoral Component, Size E And Size E Minus (E-)",Type II,2024-04-05,2024-04-17,Zimmer Biomet,94327,2024-03-28,2024-04-22,Class II,Zimmer Biomet,JWH,Knee,nexgen,0.273,8,-5.0
+7.286,72508,RA-72508,"Oxford Partial Knee System, Fixed Lateral Tibial Construct",Type II,2022-12-22,2023-01-03,Zimmer Biomet,91365,2022-12-15,2023-01-26,Class II,Zimmer Biomet,HRY,Knee,oxford,0.229,7,-23.0
+7.222,72402,RA-72402,Nexgen Complete Knee Solution Stemmed Non-Augment Tibial Comp (Cr/Ps) Option,Type II,2022-12-13,2022-12-22,Zimmer Biomet,92531,2023-05-19,2023-07-05,Class II,Zimmer Biomet,JWH,Knee,nexgen,0.222,-157,-195.0
+7.222,75285,RA-75285,ATTUNE™ AFFIXIUM™ Knee System Tibial Base,Type II,2024-03-13,2024-03-22,DePuy Synthes,94222,2024-03-12,2024-03-29,Class II,DePuy Synthes,MBH,Knee,attune,0.222,1,-7.0
+7.143,74218,RA-74218,Stryker Triathlon Fixation Peg,Type II,2023-08-21,2023-08-31,Stryker,94026,2024-02-06,2024-03-06,Class II,Stryker,MBH,Knee,triathlon,0.214,-169,-188.0
+6.818,75079,RA-75079,Triathlon Total Knee Systems,Type II,2024-02-06,2024-02-16,Stryker,92257,2023-04-13,2023-05-30,Class II,Stryker,MBH,Knee,triathlon,0.182,299,262.0
+6.667,63993,RA-63993,Triathlon System,Type II,2022-03-07,2022-03-17,Stryker,90241,2022-03-30,2022-06-03,Class II,Stryker,JWH,Knee,triathlon,0.167,-23,-78.0
+6.29,74779,RA-74779,Scorpio and Duracon Total Knee Systems,Type II,2023-12-05,2023-12-21,Stryker,93687,2023-12-01,2024-01-31,Class II,Stryker,JWH,Knee,scorpio,0.129,4,-41.0
+6.163,73008,RA-73008,Attune System - Tibial Insert Fixed Bearing Posterior Stabilized,Type II,2023-02-23,2023-03-03,DePuy Synthes,91752,2023-02-15,2023-03-17,Class II,DePuy Synthes,"KRO,OIY",Knee,attune,0.116,8,-14.0
+6.053,72014,RA-72014,"G7 Acetabular Shell 3 Hole Osseoti, Cementless",Type II,2022-10-04,2022-10-14,Zimmer Biomet,91866,2023-02-06,2023-03-23,Class II,Zimmer Biomet,LPH,Hip,g7,0.105,-125,-160.0
+6.034,52572,,  Zimmer PSI Knee-Nexgen PRI Jigs & Offset Tibia Rotation Right (2014-11-03) ,Type II,2014-11-03,2014-11-18,Zimmer Biomet,71009,2015-04-02,2015-05-01,Class II,Zimmer Biomet,JWH,Knee,nexgen,0.103,-150,-164.0
+5.833,64347,RA-64347,Attune Measured Sizing And Rotation Guide,Type II,2022-06-30,2022-07-13,DePuy Synthes,88722,2021-09-09,,Class II,DePuy Synthes,JWH,Knee,attune,0.083,294,
+5.571,24324,,  Important Safety Information on Stryker Trident Hip Implants - Notice to Hospitals ,nan,2008-02-13,2008-02-13,Stryker,46691,2008-01-21,2008-06-12,Pre-2012_Unclassed,Stryker,MEH,Hip,trident,0.057,23,-120.0
+5.408,75835,RA-75835,CPT Hip System Femoral Stem 12/14 Neck Taper,Type II,2024-07-08,2024-07-19,Zimmer Biomet,94923,2024-07-02,2024-07-30,Class II,Zimmer Biomet,JDI,Hip,cpt,0.041,6,-11.0
+5.273,62598,,  ATTUNE REVISION CEMENTED STEM 16X80MM (2021-07-07) ,Type II,2021-07-07,2021-07-16,Other,88413,2021-07-01,,Class II,DePuy Synthes,JWH,Knee,attune,0.227,6,
+5.105,44403,,  Vanguard Total Knee System-PS Open Box Femoral Components ,Type II,2017-01-25,2017-01-25,Other,79250,2017-10-03,,Class II,Zimmer Biomet,MBH,Knee,vanguard,0.211,-251,
+4.905,61021,,  Vanguard Knee System PS Tibial Bearing 11 mm 63/67 mm (2018-05-16) ,Type II,2018-05-16,2018-06-06,Other,79161,2017-09-29,,Class II,Zimmer Biomet,JWH,Knee,vanguard,0.19,229,
+4.765,55977,,  LFIT COCR V40 and COCR LFIT Femoral Heads ,Type II,2016-08-24,2016-08-24,Other,72297,2015-09-08,2015-11-10,Class II,Stryker,LPH,Hip,lfit,0.176,351,288.0
+4.765,59737,,"  Triathlon Femoral Distal Augments (10 AND 15 mm, SIZE 2, LEFT and RIGHT) (2019-08-09) ",Type II,2019-08-09,2019-08-23,Other,83671,2019-08-19,,Class II,Stryker,MBH,Knee,triathlon,0.176,-10,
+4.739,58048,,  Triathlon Total Knee System - Tibial Augment (2018-02-02) ,Type III,2018-02-02,2018-02-16,Other,79600,2018-01-30,,Class II,Stryker,MBH,Knee,triathlon,0.174,3,
+4.667,52075,,"  Persona Knee-Tibial Articular Surface, Persona-CPS Tibial Articular Prov.(Top) and Persona-CPS Tibial Articular (Botto",Type II,2014-08-02,2014-08-22,Other,69354,2014-10-07,2014-10-23,Class II,Zimmer Biomet,JWH,Knee,persona,0.167,-66,-62.0
+4.667,52786,,  EVOLUTION MP Total Knee Sys - Tibial Base Keeled (2015-01-28) ,Type II,2015-01-28,2015-03-06,Other,70477,2015-02-02,2015-03-06,Class II,MicroPort,JWH,Knee,evolution,0.167,-5,0.0
+4.667,61007,,  LFIT CoCr V40 Head and Femoral Head COCR LFIT (2018-05-24) ,Type II,2018-05-24,2018-06-01,Other,80059,2018-05-22,,Class II,Stryker,JDI,Hip,lfit,0.167,2,
+4.379,53308,,  Triathlon Distal Capture Assembly (2015-02-12) ,Type II,2015-02-12,2015-03-20,Other,70341,2015-02-12,2015-03-16,Class II,Stryker,MBH,Knee,triathlon,0.138,0,4.0
+4.379,55118,,  TRIDENT CONSTRAINED LINER IMPACTOR TIPS (2016-06-06) ,Type II,2016-06-06,2016-06-24,Other,74500,2016-06-03,,Class II,Stryker,LPH,Hip,trident,0.138,3,
+4.333,58855,,  NexGen Complete Knee Solution and Rotating Hinge Knee (2018-11-04) ,Type III,2018-11-04,2018-11-28,Other,81604,2018-10-31,,Class II,Zimmer Biomet,JWH,Knee,nexgen,0.133,4,
+4.25,52223,,  Persona Articular Surface Inserter (2014-10-07) ,Type III,2014-10-07,2014-10-22,Other,70105,2014-11-25,2015-02-03,Class II,Zimmer Biomet,JWH,Knee,persona,0.125,-49,-104.0
+4.25,54431,,"  DURACON TOTAL KNEE SYSTEM - HEMI,FLAT, TIBIAL AUGMENTS(2015-09-22) ",Type II,2015-09-22,2015-10-08,Other,72498,2015-09-21,2015-12-02,Class II,Stryker,JWH,Knee,duracon,0.125,1,-55.0
+4.25,61923,,"  Oxford Partial Knee System Fixed Lateral Tibial Construct, Right-Cemented, E3 (2020-12-02) ",Type II,2020-12-02,2020-12-18,Other,85524,2020-04-17,,Class II,Zimmer Biomet,"HRY,JDI,JWH,LZO,MBH",Both,oxford,0.125,229,
+4.071,53212,,  NexGen Complete Knee Femoral Impactor (2015-05-04) ,Type II,2015-05-04,2015-05-26,Other,68457,2014-05-19,2014-06-27,Class II,Zimmer Biomet,JWH,Knee,nexgen,0.107,350,333.0
+4.053,52927,,  Persona Tibial Articular Surface Insert (2014-11-27) ,Type II,2014-11-27,2014-12-05,Other,68878,2014-08-07,2014-09-04,Class II,Zimmer Biomet,JWH,Knee,persona,0.105,112,92.0
+4.026,55868,,  SCORPIO PATELLA ASSEMBLY INSTRUMENT (2016-08-02) ,Type II,2016-08-02,2016-08-19,Other,75015,2016-08-01,2016-09-13,Class II,Stryker,MBH,Knee,scorpio,0.103,1,-25.0
+4.0,53406,,  PERSONA ANTERIOR REFERENCING SIZER (2015-03-13) ,Type II,2015-03-13,2015-04-02,Other,70676,2015-03-10,2015-04-01,Class II,Zimmer Biomet,JWH,Knee,persona,0.1,3,1.0
+4.0,61521,,  POLARSTEM COLLAR Reamer Guide (2020-07-22) ,Type II,2020-07-22,2020-08-14,Other,86099,2020-07-22,,Class II,Smith & Nephew,LZO,Hip,polarstem,0.1,0,
+4.0,62243,,  SPECIALTY TRIATHLON TS TRIAL CUTTING GUIDE (2021-03-04) ,Type I,2021-03-04,2021-03-16,Other,87517,2021-03-05,2021-04-09,Class II,Stryker,JWH,Knee,triathlon,0.1,-1,-24.0
+3.98,53935,,  ATTUNE Tibial Articulation Surface Instruments (2015-06-16) ,Type II,2015-06-16,2015-07-08,Other,71421,2015-06-12,2015-07-20,Class II,DePuy Synthes,MBH,Knee,attune,0.098,4,-12.0
+3.909,63384,,  Vanguard Knee System & RingLoc Hip System (2020-04-15) ,Type II,2020-04-15,2020-05-01,Other,86923,2020-12-01,,Class II,Zimmer Biomet,JWH,Knee,vanguard,0.091,-230,
+3.882,55742,,  VANGUARD KNEE SYSTEM FEMORAL AUGMENT (2016-08-12) ,Type III,2016-08-12,2016-08-19,Other,73400,2016-02-05,2016-03-25,Class II,Zimmer Biomet,MBH,Knee,vanguard,0.088,189,147.0
+3.714,54331,,  TRIATHLON MIS DISTAL CAPTURE (2015-10-01) ,Type II,2015-10-01,2015-10-22,Other,72381,2015-09-29,2015-11-09,Class II,Stryker,JWH,Knee,triathlon,0.071,2,-18.0
+3.704,55735,,  TANDEM INTL BIPOLAR SHELL/LINER ,Type II,2016-09-06,2016-09-06,Other,75283,2016-08-29,,Class II,Smith & Nephew,KWY,Hip,tandem,0.07,8,
+3.698,50467,,  Nexgen Femoral Component (2013-09-05) ,Type II,2013-09-05,2013-09-27,Other,65799,2013-08-30,2013-10-25,Class II,Zimmer Biomet,"JDI,JWH,KWA,KWY,LPH,NJL",Both,nexgen,0.07,6,-28.0
+3.674,56475,,"  COCR Modular Neck Components, SMF Hip Stem Systems, and Redapt Femoral Systems (2016-11-17) ",Type II,2016-11-17,2016-12-05,Other,75873,2016-11-15,,Class II,Smith & Nephew,MEH,Hip,redapt,0.067,2,
+3.667,57441,,  VerSys Beaded Hip Stem Femoral Stem Beaded Fullcoat Collared 12/14 Neck Taper and Zimmer Segmental System Distal Femor,Type II,2017-08-11,2017-09-05,Zimmer Biomet,79406,2018-03-01,2018-03-14,Class II,Zimmer Biomet,LPH,Hip,,0.167,-202,-190.0
+3.652,52084,,  Persona Distal Valgus Alignment Guide (2014-07-31) ,Type II,2014-07-31,2014-08-08,Other,69632,2014-10-16,2014-11-21,Class II,Zimmer Biomet,JWH,Knee,persona,0.065,-77,-105.0
+3.638,52316,,  Scorpio NRG Knee System - Cruciate Retaining Femoral Component with Lugs (2014-08-22) ,Type II,2014-08-22,2014-09-22,Other,70784,2015-02-27,2015-05-14,Class II,Stryker,JWH,Knee,scorpio,0.064,-189,-234.0
+3.625,52426,,  Persona Knee System - Female Hex Screw (2014-09-08) ,Type II,2014-09-08,2014-09-16,Other,70523,2015-01-28,2015-03-12,Class II,Zimmer Biomet,MBH,Knee,persona,0.062,-142,-177.0
+3.625,53545,,  LCS COMPLETE KNEE SYSTEM (2015-03-05) ,Type II,2015-03-05,2015-04-14,Other,71085,2015-03-04,2015-05-26,Class II,DePuy Synthes,NJL,Knee,lcs,0.062,1,-42.0
+3.588,56790,,  Oxford Partial Knee-Uncemented Tibial Component Porous +Ha ,Type II,2017-04-13,2017-04-13,Other,76507,2017-02-17,2017-03-27,Class II,Zimmer Biomet,"HRY,JDI,JWH",Both,oxford,0.059,55,17.0
+3.481,75229,RA-75229,Trident II Clusterhole HA Acetabular Shell,Type II,2024-02-27,2024-03-13,Stryker,94215,2024-02-27,2024-04-25,Class II,Stryker,LPH,Hip,,0.148,0,-43.0
+3.476,55539,,  TRIATHLON MODULAR HANDLE (2016-06-29) ,Type II,2016-06-29,2016-07-19,Other,74619,2016-06-23,,Class II,Stryker,MBH,Knee,triathlon,0.048,6,
+3.469,52988,,  Persona TASP Shims and Persona Constrained TASP Shims (2014-12-16) ,Type II,2014-12-16,2014-12-23,Other,70240,2014-12-11,2015-02-04,Class II,Zimmer Biomet,OIY,Knee,persona,0.047,5,-43.0
+3.455,61609,,  Ringloc Bipolar Acetabular Components (2020-09-10) ,Type II,2020-09-10,2020-09-18,Other,86382,2020-09-03,2020-10-09,Class II,Zimmer Biomet,JDI,Hip,ringloc,0.045,7,-21.0
+3.417,44329,,  NexGen - TM Components (2016-04-22) ,Type II,2016-04-22,2016-04-29,Other,72750,2015-12-03,2016-01-05,Class II,Zimmer Biomet,JWH,Knee,nexgen,0.042,141,115.0
+3.375,55462,,  REFLECTION ACETABULAR SYSTEM - SCREW (2016-07-06) ,Type II,2016-07-06,2016-07-22,Other,74617,2016-07-06,2016-07-28,Class II,Smith & Nephew,MEH,Hip,reflection,0.037,0,-6.0
+3.345,52113,,  Trident Acetabular System Hemispherical Surgical Protocol and Trident Product Reference Guide (2014-09-22) ,Type II,2014-09-22,2014-10-09,Other,70100,2014-12-15,2015-02-03,Class II,Stryker,MEH,Hip,trident,0.034,-84,-117.0
+3.333,57270,,  Tmzf Press Fit Stem - 127 (Degrees) and Accolade Ii 127 Degrees Neck Angle Hip Stemp (2017-07-26) ,Type II,2017-07-26,2017-09-08,Other,79038,2017-07-21,,Class II,Stryker,LPH,Hip,accolade,0.033,5,
+3.323,61512,,  GENESIS II Tibial Base Plate (2020-07-17) ,Type II,2020-07-17,2020-08-14,Other,86496,2020-09-21,,Class II,Smith & Nephew,JWH,Knee,genesis,0.032,-66,
+3.294,61102,,  JOURNEY Knee System - Femoral OXINIUM and COCR Nonporous Bi-Cruciate Stabilized (BCS) (2018-06-19) ,Type II,2018-06-19,2018-07-05,Other,81766,2018-12-10,,Class II,Smith & Nephew,JWH,Knee,journey,0.029,-174,
+3.27,50933,,  Navigation Compatible Accolade Broach Handle (2013-11-26) ,Type II,2013-11-26,2014-01-06,Other,66761,2013-10-25,2013-12-07,Class II,Stryker,JDI,Hip,accolade,0.027,32,30.0
+3.256,57452,,  Persona The Personalized Knee System Tibila Sizing Plate (2017-08-15) ,Type III,2017-08-15,2017-09-26,Other,79991,2017-08-07,,Class II,Zimmer Biomet,JWH,Knee,persona,0.026,8,
+3.256,62444,,  PINNACLE ACETABULAR CUP SYSTEM (2021-05-13) ,Type II,2021-05-13,2021-05-26,Other,86946,2020-12-15,,Class II,DePuy Synthes,KWA,Hip,pinnacle,0.026,149,
+3.244,52245,,  Nexgen TM Tibial Impactor Pad (2014-10-17) ,Type III,2014-10-17,2014-10-29,Other,70605,2015-02-04,2015-03-26,Class II,Zimmer Biomet,MBH,Knee,nexgen,0.024,-110,-148.0
+3.213,54572,,  CUSTOM TRILOGY STYLE ALLOFIT IT INSERTER (2015-11-24) ,Type III,2015-11-24,2016-01-14,Other,73981,2016-05-04,2016-05-16,Class II,Zimmer Biomet,"JDI,LPH",Hip,trilogy,0.021,-162,-123.0
+3.111,60827,,  Zimmer Segmental System Proximal Femoral Component (2018-04-18) ,Type II,2018-04-18,2018-04-18,Zimmer Biomet,79684,2018-03-29,,Class II,Zimmer Biomet,LZO,Hip,,0.111,20,
+3.077,48305,,  Procotyl and Profemur Products ,Type II,2012-10-01,2012-10-01,Other,63338,2012-09-05,2012-10-31,Class II,Stryker,LPH,Hip,profemur,0.008,26,-30.0

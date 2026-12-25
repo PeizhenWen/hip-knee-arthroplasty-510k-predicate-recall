@@ -1,0 +1,72 @@
+[
+  {
+    "id": "depuy_asr_hip",
+    "recall_date": "2010-03-05",
+    "pre_recall_total_inclusive": 596,
+    "pre_recall_injury_death_inclusive": 590,
+    "injury_le_total": true
+  },
+  {
+    "id": "zimmer_durom_cup",
+    "recall_date": "2008-07-22",
+    "pre_recall_total_inclusive": 94,
+    "pre_recall_injury_death_inclusive": 90,
+    "injury_le_total": true
+  },
+  {
+    "id": "stryker_rejuvenate_abg2",
+    "recall_date": "2012-04-30",
+    "pre_recall_total_inclusive": 94,
+    "pre_recall_injury_death_inclusive": 88,
+    "injury_le_total": true
+  },
+  {
+    "id": "zimmer_kinectiv_ml_taper",
+    "recall_date": "2015-05-18",
+    "pre_recall_total_inclusive": 81,
+    "pre_recall_injury_death_inclusive": 74,
+    "injury_le_total": true
+  },
+  {
+    "id": "zimmer_persona_tm_knee",
+    "recall_date": "2016-05-11",
+    "pre_recall_total_inclusive": 254,
+    "pre_recall_injury_death_inclusive": 138,
+    "injury_le_total": true
+  },
+  {
+    "id": "microport_advance2_knee",
+    "recall_date": "2016-06-21",
+    "pre_recall_total_inclusive": 785,
+    "pre_recall_injury_death_inclusive": 772,
+    "injury_le_total": true
+  },
+  {
+    "id": "stryker_lfit_v40_head",
+    "recall_date": "2016-08-29",
+    "pre_recall_total_inclusive": 1127,
+    "pre_recall_injury_death_inclusive": 1009,
+    "injury_le_total": true
+  },
+  {
+    "id": "exactech_connexion_gxl",
+    "recall_date": "2021-06-29",
+    "pre_recall_total_inclusive": 305,
+    "pre_recall_injury_death_inclusive": 291,
+    "injury_le_total": true
+  },
+  {
+    "id": "exactech_optetrak_truliant",
+    "recall_date": "2021-08-30",
+    "pre_recall_total_inclusive": 1959,
+    "pre_recall_injury_death_inclusive": 1836,
+    "injury_le_total": true
+  },
+  {
+    "id": "zimmer_nexgen_stemmed_knee",
+    "recall_date": "2022-12-06",
+    "pre_recall_total_inclusive": 751,
+    "pre_recall_injury_death_inclusive": 715,
+    "injury_le_total": true
+  }
+]
