@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Article 25 (Final Analysis) Publication Vector Figure Generator
+Article 25 (v3.2 — G2A-08) Publication Vector Figure Generator
 Generates strictly 3 Main Figures (3F + 2T = 5 main displays) + 2 Supplementary Figures.
 Hard visual compliance:
   - Pure vector PDF (pdf.fonttype=42, ps.fonttype=42, Type 3 fonts = 0)
@@ -44,10 +44,10 @@ plt.rcParams.update({
     "axes.facecolor": "white",
 })
 
-BASE = pathlib.Path(__file__).resolve().parent.parent
+BASE = pathlib.Path(str(Path(__file__).resolve().parents[1]))
 RES = BASE / "_WORK" / "03_results"
 FIG = BASE / "_WORK" / "04_figures"
-SUB_FIG = BASE / "figures"
+SUB_FIG = BASE / "SUBMISSION" / "00_" / "Figure"
 FIG.mkdir(parents=True, exist_ok=True)
 SUB_FIG.mkdir(parents=True, exist_ok=True)
 
@@ -88,27 +88,28 @@ def make_figure_1():
     ax1.set_xlabel("Years since 510(k) clearance", fontweight="bold")
     ax1.set_ylabel("Cumulative recall incidence (%)", fontweight="bold")
     ax1.set_title("Primary ≥2003 Cohort: Hip vs Knee 510(k)", fontsize=8.5, fontweight="bold", loc="left")
-    ax1.text(0.54, 0.06, "Hip vs Knee\nlog-rank P = 0.0041", transform=ax1.transAxes, fontsize=7.4, fontweight="bold",
+    ax1.text(0.42, 0.05, "Hip vs Knee (10-yr diff +3.9 pp,\njackknife 95% CI +0.01 to +7.8 pp)\nUnclustered log-rank P = 0.0041",
+             transform=ax1.transAxes, fontsize=6.9, fontweight="bold",
              color=C_DARK, bbox=dict(boxstyle="round,pad=0.28", facecolor="#F9FAFB", edgecolor=C_GRAY, lw=0.6))
     ax1.legend(frameon=False, loc="upper left", fontsize=7.0)
     ax1.text(-0.10, 1.04, "a", transform=ax1.transAxes, fontsize=10.5, fontweight="bold")
 
-    # Panel b: Left-Truncation Bias Audit (Primary >=2003 vs Delayed-Entry vs Immortal-Biased Naive)
+    # Panel b: Delayed-Entry Audit for Incomplete Pre-2003 Capture
     for df_c, col, ls, lw, lbl in [
         (km_all, C_BLUE, "-", 1.9, "Primary ≥2003 cohort (N = 1,605; 10-yr 21.8%)"),
         (km_del, C_TEAL, "--", 1.7, "Delayed-entry all-time (N = 3,155; 10-yr 19.1%)"),
-        (km_nai, C_VERM, ":", 1.9, "Naive all-time (N = 3,157; 10-yr 11.7%, biased)"),
+        (km_nai, C_VERM, ":", 1.9, "Naive all-time (N = 3,157; 10-yr 11.7%)"),
     ]:
         sub = df_c[df_c["time"] <= 15.0]
         ax2.step(sub["time"], sub["cum_inc"] * 100, where="post", color=col, ls=ls, lw=lw, label=lbl)
-    ax2.annotate("Pre-2003 immortal-time\nbias halves apparent risk",
-                 xy=(10, 11.7), xytext=(5.5, 4.0), fontsize=7.2, color=C_VERM, fontweight="bold",
+    ax2.annotate("Delayed entry increased 10-yr\nestimate from 11.7% to 19.1%",
+                 xy=(10, 11.7), xytext=(4.8, 3.8), fontsize=7.1, color=C_VERM, fontweight="bold",
                  arrowprops=dict(arrowstyle="->", color=C_VERM, lw=1.0))
     ax2.set_xlim(0, 15.2); ax2.set_ylim(0, 36)
     ax2.set_xticks([0, 3, 5, 10, 15])
     ax2.set_xlabel("Years since 510(k) clearance", fontweight="bold")
     ax2.set_ylabel("Cumulative recall incidence (%)", fontweight="bold")
-    ax2.set_title("Left-Truncation Audit & Immortal-Time Correction", fontsize=8.5, fontweight="bold", loc="left")
+    ax2.set_title("Delayed-Entry Audit for Pre-2003 Capture", fontsize=8.5, fontweight="bold", loc="left")
     ax2.legend(frameon=False, loc="upper left", fontsize=7.0)
     ax2.text(-0.10, 1.04, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
 
@@ -126,7 +127,7 @@ def make_figure_2():
     pcm = R2["predicate_cascade_models"]
     sr = S2B["r_sensitivity_models"]
 
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.6, 5.0), gridspec_kw={"width_ratios": [0.95, 1.25]})
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.4, 5.0), gridspec_kw={"width_ratios": [0.90, 1.25]})
 
     # Panel a: Simon-Makuch Time-Updated Surveillance Curves
     for df_c, col, lbl in [
@@ -150,11 +151,11 @@ def make_figure_2():
 
     # Panel b: Co-Primary Estimands & Specification Forest Plot
     specs = [
-        ("Co-Primary 1: Clearance Baseline (562 exposed)", pcm["baseline_dir_2003"]["terms"]["baseline_tainted_direct"], C_TEAL, True),
-        ("  FDA Public Posting Date Baseline (462 exposed)", sr["baseline_dir_posted_strict"], C_TEAL, False),
-        ("  Mature ≥2012 Baseline (n = 938)", pcm["baseline_dir_2012_mature"]["terms"]["baseline_tainted_direct"], C_TEAL, False),
-        ("Co-Primary 2: AG Applicant-Clustered", pcm["ag_dir_primary"]["terms"]["tainted"], C_BLUE, True),
-        ("  AG Model-Based (unclustered)", pcm["ag_dir_model_based"]["terms"]["tainted"], C_GRAY, False),
+        ("Co-Primary 1: Initiated ≤ Clearance (562 exposed)", pcm["baseline_dir_2003"]["terms"]["baseline_tainted_direct"], C_TEAL, True),
+        ("  FDA Public Posting ≤ Clearance (462 exposed)", sr["baseline_dir_posted_strict"], C_TEAL, False),
+        ("  Mature ≥2012 Initiation Baseline (n = 938)", pcm["baseline_dir_2012_mature"]["terms"]["baseline_tainted_direct"], C_TEAL, False),
+        ("Co-Primary 2: AG Clustered + Predicate Count", pcm["ag_dir_primary"]["terms"]["tainted"], C_BLUE, True),
+        ("  AG Unclustered (no predicate count)", pcm["ag_dir_model_based"]["terms"]["tainted"], C_GRAY, False),
         ("  AG Applicant-Clustered (no predicate count)", pcm["ag_dir_applicant_cluster_no_lineage"]["terms"]["tainted"], C_GRAY, False),
         ("  AG FDA Public Posting Date", sr["ag_dir_posted_strict"], C_BLUE, False),
         ("  AG 30-Day Lag", pcm["ag_dir_lag30"]["terms"]["tainted"], C_BLUE, False),
@@ -186,7 +187,7 @@ def make_figure_2():
     ax2.set_title("Co-Primary Procurement vs Surveillance Estimands", fontsize=8.4, fontweight="bold", loc="left")
     ax2.text(-0.08, 1.04, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
 
-    plt.subplots_adjust(left=0.06, right=0.81, top=0.88, bottom=0.14, wspace=0.96)
+    plt.subplots_adjust(left=0.055, right=0.815, top=0.88, bottom=0.14, wspace=1.15)
     out = FIG / "Figure_2.pdf"
     fig.savefig(out, format="pdf")
     plt.close(fig)
@@ -246,19 +247,20 @@ def make_figure_3():
             val_r = fmt_hu(h, 1)
             ax2.text(b.get_x() + b.get_width() / 2, h + 0.5, f"{val_r}%", ha="center", va="bottom", fontsize=7.2, fontweight="bold")
     ax2.set_xticks(x); ax2.set_xticklabels(yrs, fontsize=8.0)
-    ax2.set_ylim(0, 35)
+    ax2.set_ylim(0, 39)
     ax2.set_ylabel("Clinical-first Aalen–Johansen CIF (%)", fontweight="bold")
     ax2.set_title("Hip vs Knee Clinical-First CIF (N = 1,623; Gray P = 0.015)", fontsize=8.1, fontweight="bold", loc="left")
-    ax2.legend(frameon=False, loc="upper left", fontsize=7.1)
+    ax2.legend(frameon=False, loc="upper left", fontsize=7.0)
     c_hr = pcm["ag_dir_high_risk_outcome"]["terms"]["tainted"]
     e_hr = pcm["ag_dir_ever_high_risk_ignoring_competing"]["terms"]["tainted"]
     a_hr = pcm["ag_dir_admin_first_outcome"]["terms"]["tainted"]
-    ax2.text(0.03, 0.64,
-             f"Time-varying AG Cox HRs:\n"
+    ax2.text(0.03, 0.56,
+             f"Recalled vs unrecalled direct predicate\n"
+             f"Linked 510(k) (n = 1,446); AG HR (95% CI):\n"
              f"• Clinical-first (214): {c_hr['hr']:.2f} ({c_hr['ci_low']:.2f}–{c_hr['ci_high']:.2f})\n"
-             f"• Ever-clinical (243): {e_hr['hr']:.2f} ({e_hr['ci_low']:.2f}–{e_hr['ci_high']:.2f})\n"
-             f"• Admin-first (112):   {a_hr['hr']:.2f} ({a_hr['ci_low']:.2f}–{a_hr['ci_high']:.2f})",
-             transform=ax2.transAxes, fontsize=6.9, color=C_DARK,
+             f"• Ever-clinical (243):  {e_hr['hr']:.2f} ({e_hr['ci_low']:.2f}–{e_hr['ci_high']:.2f})\n"
+             f"• Admin-first (112):    {a_hr['hr']:.2f} ({a_hr['ci_low']:.2f}–{a_hr['ci_high']:.2f})",
+             transform=ax2.transAxes, fontsize=6.6, color=C_DARK,
              bbox=dict(boxstyle="round,pad=0.28", facecolor="#F9FAFB", edgecolor=C_GRAY, lw=0.6))
     ax2.text(-0.12, 1.04, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
 
@@ -270,8 +272,38 @@ def make_figure_3():
 
 
 def make_supp_figures():
-    """Generate Figure_S1.pdf (Design-Family Forest) and Figure_S2.pdf (US-Canada & FDA Posting Lag)."""
-    # S1: Design family adjusted HRs
+    """Generate Figure_S1 (FDA Posting Lag & Cross-Border Timing) and Figure_S2 (Design-Family Forest) in citation order."""
+    # S1 (cited first in Results 3.2): FDA Public Posting Lag & Cross-Border Timing Summary
+    lag = S2B["fda_posting_lag_audit"]
+    cb = MR["cross_border_us_canada"]
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.2, 4.1))
+    vals = [lag["iqr_lag_days"][0], lag["median_lag_days"], lag["iqr_lag_days"][1], lag["mean_lag_days"], lag["p90_lag_days"]]
+    lbls = ["25th pct", "Median", "75th pct", "Mean", "90th pct"]
+    bars = ax1.bar(np.arange(len(vals)), vals, color=[C_BLUE, C_VERM, C_BLUE, C_TEAL, C_PURP], width=0.55, edgecolor=C_DARK, lw=0.6)
+    for b, v in zip(bars, vals):
+        ax1.text(b.get_x() + b.get_width()/2, v + 4, f"{fmt_hu(v,1)} d", ha="center", va="bottom", fontsize=7.3, fontweight="bold")
+    ax1.set_xticks(np.arange(len(vals))); ax1.set_xticklabels(lbls, fontsize=7.5)
+    ax1.set_ylabel("Days (FDA posted − manufacturer initiated)", fontweight="bold")
+    ax1.set_ylim(0, 235)
+    ax1.set_title("FDA Public Posting Lag Distribution\n(n = 512 events with recorded posting dates)", fontsize=8.1, fontweight="bold", loc="left")
+    ax1.text(-0.12, 1.07, "a", transform=ax1.transAxes, fontsize=10.5, fontweight="bold")
+
+    cats = ["FDA first\n(initiation)", "Same day", "Health Canada\nfirst"]
+    cnts = [cb["init_lag_days_hc_minus_fda"]["fda_first_n"], cb["init_lag_days_hc_minus_fda"]["same_day_n"], cb["init_lag_days_hc_minus_fda"]["hc_first_n"]]
+    bars2 = ax2.bar(np.arange(3), cnts, color=[C_BLUE, C_GRAY, C_TEAL], width=0.52, edgecolor=C_DARK, lw=0.6)
+    for b, v in zip(bars2, cnts):
+        ax2.text(b.get_x() + b.get_width()/2, v + 1, str(v), ha="center", va="bottom", fontsize=7.5, fontweight="bold")
+    ax2.set_xticks(np.arange(3)); ax2.set_xticklabels(cats, fontsize=7.5)
+    ax2.set_ylabel("Matched US–Canada recall pairs (n = 68)", fontweight="bold")
+    ax2.set_ylim(0, 50)
+    ax2.set_title("Cross-Border Initiation Lead (n = 68 pairs)\nPublic Posting Lag: −24.0 d (n = 47 complete, P = 0.002)", fontsize=7.6, fontweight="bold", loc="left")
+    ax2.text(-0.12, 1.07, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
+    plt.subplots_adjust(left=0.09, right=0.95, top=0.82, bottom=0.16, wspace=0.28)
+    fig.savefig(FIG / "Figure_S1.pdf", format="pdf")
+    fig.savefig(FIG / "Figure_S1.png", format="png", dpi=300)
+    plt.close(fig)
+
+    # S2 (cited second in Results 3.3): Design family adjusted HRs
     terms = R2["architecture_and_pathway"]["cox_design_families"]["terms"]
     rows = []
     for k, v in terms.items():
@@ -293,36 +325,6 @@ def make_supp_figures():
     ax.set_xlabel("Applicant-Clustered Adjusted HR (Ref: Cemented Standard Hip)", fontweight="bold")
     ax.set_title("Arthroplasty Design-Family Recall Hazard Ratios (N = 1,623)", fontsize=8.6, fontweight="bold", loc="left")
     plt.subplots_adjust(left=0.35, right=0.71, top=0.90, bottom=0.14)
-    fig.savefig(FIG / "Figure_S1.pdf", format="pdf")
-    fig.savefig(FIG / "Figure_S1.png", format="png", dpi=300)
-    plt.close(fig)
-
-    # S2: FDA Public Posting Lag & Cross-Border Timing Summary
-    lag = S2B["fda_posting_lag_audit"]
-    cb = MR["cross_border_us_canada"]
-    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.0, 3.9))
-    vals = [lag["iqr_lag_days"][0], lag["median_lag_days"], lag["iqr_lag_days"][1], lag["mean_lag_days"], lag["p90_lag_days"]]
-    lbls = ["25th pct", "Median", "75th pct", "Mean", "90th pct"]
-    bars = ax1.bar(np.arange(len(vals)), vals, color=[C_BLUE, C_VERM, C_BLUE, C_TEAL, C_PURP], width=0.55, edgecolor=C_DARK, lw=0.6)
-    for b, v in zip(bars, vals):
-        ax1.text(b.get_x() + b.get_width()/2, v + 4, f"{fmt_hu(v,1)} d", ha="center", va="bottom", fontsize=7.3, fontweight="bold")
-    ax1.set_xticks(np.arange(len(vals))); ax1.set_xticklabels(lbls, fontsize=7.5)
-    ax1.set_ylabel("Days (FDA posted − manufacturer initiated)", fontweight="bold")
-    ax1.set_ylim(0, 235)
-    ax1.set_title("FDA Public Posting Lag Distribution (n = 512 events)", fontsize=8.3, fontweight="bold", loc="left")
-    ax1.text(-0.12, 1.05, "a", transform=ax1.transAxes, fontsize=10.5, fontweight="bold")
-
-    cats = ["FDA first\n(initiation)", "Same day", "Health Canada\nfirst"]
-    cnts = [cb["init_lag_days_hc_minus_fda"]["fda_first_n"], cb["init_lag_days_hc_minus_fda"]["same_day_n"], cb["init_lag_days_hc_minus_fda"]["hc_first_n"]]
-    bars2 = ax2.bar(np.arange(3), cnts, color=[C_BLUE, C_GRAY, C_TEAL], width=0.52, edgecolor=C_DARK, lw=0.6)
-    for b, v in zip(bars2, cnts):
-        ax2.text(b.get_x() + b.get_width()/2, v + 1, str(v), ha="center", va="bottom", fontsize=7.5, fontweight="bold")
-    ax2.set_xticks(np.arange(3)); ax2.set_xticklabels(cats, fontsize=7.5)
-    ax2.set_ylabel("Matched US–Canada recall pairs (n = 68)", fontweight="bold")
-    ax2.set_ylim(0, 50)
-    ax2.set_title("Cross-Border Initiation Lead (Pub lag −24 d, P = 0.002)", fontsize=8.2, fontweight="bold", loc="left")
-    ax2.text(-0.12, 1.05, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
-    plt.subplots_adjust(left=0.09, right=0.97, top=0.86, bottom=0.16, wspace=0.28)
     fig.savefig(FIG / "Figure_S2.pdf", format="pdf")
     fig.savefig(FIG / "Figure_S2.png", format="png", dpi=300)
     plt.close(fig)
